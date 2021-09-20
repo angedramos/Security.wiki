@@ -45,3 +45,15 @@ Xampp -> https://www.apachefriends.org/es/download.html
 7. Create table named "modernproducts" by clicking on save after filling necessary blank as Image shows next (This table will be used for XSS Example):
 
 <a href="https://ibb.co/N9dqF25"><img src="https://i.ibb.co/F5L1h42/Capture3.png" alt="Capture3" border="0"></a>
+
+8. Repeat the process from "6." and create a new table name "oldproducts" as Image shows next(This table will be used for SQL Injection Example):
+
+<a href="https://ibb.co/J7LZJD5"><img src="https://i.ibb.co/PhpkHqw/Capture4.png" alt="Capture4" border="0"></a>
+
+# Execution
+
+1. Download de project from GitHub (Download it as a .zip): https://github.com/angedramos/Security 
+
+<a href="https://ibb.co/s5mMnRN"><img src="https://i.ibb.co/CJ1Tg8Y/Capture1.png" alt="Capture1" border="0"></a>
+
+2. Once you've unzipped it, 
