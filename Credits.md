@@ -1,0 +1,1 @@
+This application was developed by Ángel Ramos taking advices from Daniel Correa, and Paola Vallejo.
