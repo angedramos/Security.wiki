@@ -1,3 +1,4 @@
+# Requirements
 * Wampserver
 
 ## Wampserver
@@ -37,4 +38,10 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
 
-6. Click on "products" then click
+6. Click on "products", then click (Below products) on "New":
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/R0Q1gxP/Capture2.png" alt="Capture2" border="0"></a>
+
+7. Create table named "modernproducts" by clicking on save after filling necessary blank as Image shows next (This table will be used for XSS Example):
+
+<a href="https://ibb.co/N9dqF25"><img src="https://i.ibb.co/F5L1h42/Capture3.png" alt="Capture3" border="0"></a>
