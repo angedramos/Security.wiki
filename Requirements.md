@@ -38,15 +38,15 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
 
-6. Click on "products", then click (Below products) on "New":
+6. Click on "products", then click (Below products) on "New" to create a new table:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/R0Q1gxP/Capture2.png" alt="Capture2" border="0"></a>
 
-7. Create table named "modernproducts" by clicking on save after filling necessary blank as Image shows next (This table will be used for XSS Example):
+7. Create a table named "modernproducts" by clicking on save after filling necessary blank as Image shows next (This table will be used for XSS Example):
 
 <a href="https://ibb.co/N9dqF25"><img src="https://i.ibb.co/F5L1h42/Capture3.png" alt="Capture3" border="0"></a>
 
-8. Repeat the process from "6." and create a new table name "oldproducts" as Image shows next(This table will be used for SQL Injection Example):
+8. Repeat the process from "6." and create a new table named "oldproducts" as Image shows next (This table will be used for SQL Injection Example):
 
 <a href="https://ibb.co/J7LZJD5"><img src="https://i.ibb.co/PhpkHqw/Capture4.png" alt="Capture4" border="0"></a>
 
@@ -56,4 +56,25 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://ibb.co/s5mMnRN"><img src="https://i.ibb.co/CJ1Tg8Y/Capture1.png" alt="Capture1" border="0"></a>
 
-2. Once you've unzipped it, 
+*Note: The next steps can be used for all project's executions.*
+
+2. Once you've unzipped it, Go to _Local Disk C->WAMP64->WWW_ and create a folder. For example, **"xsstest"** (It's important to avoid spaces and remember your folder's name).
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/jJHrB0y/Capture5.png" alt="Capture5" border="0"></a>
+
+3. Now choose any folder from the project you've downloaded it, each folder has two more within, double-click on any of them and copy everything what's inside and copy into "xsstest".
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XpFcWTC/Capture6-1.png" alt="Capture6-1" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/VV1YJvN/Capture6-2.png" alt="Capture6-2" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zQVj9xT/Capture6-3.png" alt="Capture6-3" border="0"></a>
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/rmHR2yg/Capture6-4.png" alt="Capture6-4" border="0"></a>
+
+4. Finally write **localhost/<your folder's name>** on your browser and you'll see the web application 
+
+<a href="https://ibb.co/XjsQ04p"><img src="https://i.ibb.co/n6cGd0f/Capture7.png" alt="Capture7" border="0"></a>
+
+<a href="https://ibb.co/nPNvpyB"><img src="https://i.ibb.co/HhfsZyC/Capture7final.png" alt="Capture7final" border="0"></a>
+
