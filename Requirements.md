@@ -1,6 +1,3 @@
-# Requirements
-* Wampserver
-
 ## Wampserver
 1. Get Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions (x86 and x64):
 
