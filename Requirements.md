@@ -53,7 +53,7 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://ibb.co/s5mMnRN"><img src="https://i.ibb.co/CJ1Tg8Y/Capture1.png" alt="Capture1" border="0"></a>
 
-*Note: The next steps can be used for all project's executions.*
+**Note: The next steps can be used for all project's executions.**
 
 2. Once you've unzipped it, Go to _Local Disk C->WAMP64->WWW_ and create a folder. For example, **"xsstest"** (It's important to avoid spaces and remember your folder's name).
 
