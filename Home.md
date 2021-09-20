@@ -4,6 +4,8 @@ This repository shows some of the most common hacking techniques and how to prot
 
 These are some of the most known hacking techniques:
 
-* XSS: the application will be deployed over a browser. Therefore, HTML, CSS, and JavaScript code will be used to develop this application.
-* SQL Injection: the application will allow the management of posts and comments. It should list posts, create posts, list a single post with comments, create comments, and delete comments.
-* CSRF: the application will use a MySQL database to store the posts and comments data.
+* XSS (Cross-Site Scripting): It's a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end user.
+
+* SQL Injection: This vulnerability consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploit can read sensitive data from the database, modify database data (Insert/Update/Delete), execute administration operations on the database (such as shutdown the DBMS), recover the content of a given file present on the DBMS file system and in some cases issue commands to the operating system.
+
+* CSRF: This type of injection forces an end user to execute unwanted actions on a web application in which they’re currently authenticated. With a little help of social engineering (such as sending a link via email or chat), an attacker may trick the users of a web application into executing actions of the attacker’s choosing.
