@@ -42,7 +42,7 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/R0Q1gxP/Capture2.png" alt="Capture2" border="0"></a>
 
-7. Create a table named "modernproducts" by clicking on save after filling necessary blank as Image shows next (This table will be used for XSS Example):
+7. Create a table named "modernproducts" by clicking on save after filling necessary blanks as Image shows next (This table will be used for XSS Example):
 
 <a href="https://ibb.co/N9dqF25"><img src="https://i.ibb.co/F5L1h42/Capture3.png" alt="Capture3" border="0"></a>
 
