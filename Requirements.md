@@ -47,6 +47,10 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://ibb.co/J7LZJD5"><img src="https://i.ibb.co/PhpkHqw/Capture4.png" alt="Capture4" border="0"></a>
 
+9. Repeat the process from "6." and create a new table named "variantproducts" as Image shows next (This table will be used for CSRF Example):
+
+<a href="https://ibb.co/Bjd9vMd"><img src="https://i.ibb.co/xGPNwTP/Capture8.png" alt="Capture8" border="0"></a>
+
 # Execution
 
 1. Download de project from GitHub (Download it as a .zip): https://github.com/angedramos/Security 
