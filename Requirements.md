@@ -51,11 +51,11 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 1. Download de project from GitHub (Download it as a .zip): https://github.com/angedramos/Security 
 
-<a href="https://ibb.co/s5mMnRN"><img src="https://i.ibb.co/CJ1Tg8Y/Capture1.png" alt="Capture1" border="0"></a>
+<a href="https://ibb.co/6N5bngP"><img src="https://i.ibb.co/nRSfgzc/github1.png" alt="github1" border="0"></a>
 
 **Note: The next steps can be used for all project's executions.**
 
-2. Once you've unzipped it, Go to _Local Disk C->WAMP64->WWW_ and create a folder. For example, **"xsstest"** (It's important to avoid spaces and remember your folder's name).
+2. Once you've unzipped it, Go to **_Local Disk C->WAMP64->WWW_** and create a folder. For example, **"xsstest"** (It's important to avoid spaces and remember your folder's name).
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jJHrB0y/Capture5.png" alt="Capture5" border="0"></a>
 
