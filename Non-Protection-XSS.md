@@ -1,4 +1,4 @@
-To start with the example just click where the WA(Web application) indicates.
+To start with the example just click where the WA(Web Application) indicates.
 
 <a href="https://ibb.co/tCwQ0vX"><img src="https://i.ibb.co/3h54xjz/n1.png" alt="n1" border="0"></a>
 
@@ -13,6 +13,6 @@ As you can see, we're trying to send a script where description input is.
  
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/SxqqLD6/n3.png" alt="n3" border="0"></a>
 
-If we save it and o to "All registered products", we'll see that script was executed which it's a big risk for this WA if it manages sensitives data like Password, Credit Number, etc. This type of attack is an "Stored XSS" because the script is kept in server.
+If we save it and go to "All registered products", we'll see that script was executed which it's a big risk for this WA if it manages sensitives data like Password, Credit Number, etc. This type of attack is an "Stored XSS" because the script is kept in server.
 
 <a href="https://ibb.co/dGRN5bn"><img src="https://i.ibb.co/RzqXDhL/n4.png" alt="n4" border="0"></a>
