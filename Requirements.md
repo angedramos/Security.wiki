@@ -19,13 +19,12 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/26QnW6Y/googlecapture.png" alt="googlecapture" border="0"></a>
 
-
 3. Start WampServer and wait for a few minutes until all services are running (green color means it):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
 _If it does not work, **restart all services** or use another program:_
-Xampp -> https://www.apachefriends.org/es/download.html 
+Xampp -> https://www.apachefriends.org/es/download.html (Check its installation and configuration clicking here ) 
 
 4. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
 
