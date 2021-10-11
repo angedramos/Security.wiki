@@ -1,7 +1,14 @@
-We saw an CSRF Attack, now we'll see how we can protect our WA against that.
-We'll do exactly what we did in [Non Protection CSRF](https://github.com/angedramos/Security/wiki/Non-Protection-CSRF)
+First, make sure Wampserver is running and copy this link on your browser:
+
+http://localhost/Security-main/CSRF/Protection_CSRF/
+
+Click where the WA(Web Application) indicates.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zmCxB2R/1.png" alt="1" border="0"></a>
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/1f0cPyr/1.png" alt="1" border="0"></a>
+
+On your browser copy _**http://localhost/Security-main/CSRF/Protection_CSRF/hacker.php**_ and try to add a product.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/D8jyc8r/2.png" alt="2" border="0"></a>
 
