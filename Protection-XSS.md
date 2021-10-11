@@ -1,9 +1,14 @@
-We saw an XSS Attack, now we'll see how we can protect our WA against that.
-We'll do exactly what we did in [Non Protection XSS](https://github.com/angedramos/Security/wiki/Non-Protection-XSS)
+First, make sure Wampserver is running and copy this link on your browser:
+
+http://localhost/Security-main/XSS/Protection_XSS/
+
+Click where WA indicaties:
 
 <a href="https://ibb.co/tCwQ0vX"><img src="https://i.ibb.co/3h54xjz/n1.png" alt="n1" border="0"></a>
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/yBgsCtX/n2.png" alt="n2" border="0"></a>
+
+Now try to enter a script on Description Field
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/XY1qNHR/Capture.png" alt="Capture" border="0"></a>
 
