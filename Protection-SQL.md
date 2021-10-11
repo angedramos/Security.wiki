@@ -1,11 +1,26 @@
-We saw an SQL Injection Attack, now we'll see how we can protect our WA against that.
-We'll do exactly what we did in [Non Protection SQL Injection](https://github.com/angedramos/Security/wiki/Non-Protection-SQL)
+First, make sure Wampserver is running and copy this link on your browser:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/YDjpcc5/2.png" alt="2" border="0"></a>
+http://localhost/Security-main/SQL_Injection/Protection_SQL_Injection/
+
+Click where the WA(Web Application) indicates.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zmCxB2R/1.png" alt="1" border="0"></a>
+
+If we try to enter this:
+
+Title Field
+
+> **' or '1' ='1**
+
+Description Field
+
+> **'; ALTER TABLE product RENAME Hacked; SELECT * FROM `product` where '1'='1**
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/gM5MR3G/sqlcambio2.png" alt="sqlcambio2" border="0"></a>
 
 If we save the last sentence, go to **[PHPMyAdmin](http://127.0.0.1/phpmyadmin/)** and reload it, we'll see there is no recent changes.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/qrdXCLm/2.png" alt="2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Gd7mpb6/nuevo.png" alt="nuevo" border="0"></a>
 
 What's the Difference?
 
