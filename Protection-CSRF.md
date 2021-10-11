@@ -19,6 +19,8 @@ Because this is the way to verify that all necessary data comes from the expecte
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6P3pKZN/4.png" alt="4" border="0"></a>
 
+_**What's the Difference?**_
+
 We generate a random code named "token"
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/y8WMmqG/5.png" alt="5" border="0"></a>
@@ -29,4 +31,4 @@ Now we put it in the respective HTML page with attribute "hidden"
 
 Finally validate if token exists and is equal to the generated one to execute the SQL Query.
 
-<a href="https://ibb.co/YW7hDKJ"><img src="https://i.ibb.co/wLN4Jb8/6.png" alt="6" border="0"></a>
+<a href="https://ibb.co/FKFRpYp"><img src="https://i.ibb.co/g3xkYWY/codecsrf.png" alt="codecsrf" border="0"></a>
