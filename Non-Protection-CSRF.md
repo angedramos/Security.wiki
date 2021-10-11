@@ -1,9 +1,15 @@
-To start with the example just click where the WA(Web Application) indicates.
+First, make sure Wampserver is running and copy this link on your browser:
+
+http://localhost/Security-main/CSRF/NonProtection_CSRF/
+
+Click where the WA(Web Application) indicates.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/zmCxB2R/1.png" alt="1" border="0"></a>
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/gTxsYWs/1.png" alt="1" border="0"></a>
 
 You can add a product with no trouble, the real thing is to prevent someone else can add a product from other place different to
-the excepted Page. So, on your browser write _**localhost/<your folder's name>/hacker.php**_ and we'll see a similar WA with remarkable differences.
+the excepted Page. So, on your browser write _**http://localhost/Security-main/CSRF/NonProtection_CSRF/hacker.php**_ and we'll see a similar WA with remarkable differences.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/D8jyc8r/2.png" alt="2" border="0"></a>
 
