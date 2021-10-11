@@ -87,25 +87,20 @@ Now, follow the next Image and create it (Repeat this process on the other Datab
 
 <a href="https://ibb.co/6N5bngP"><img src="https://i.ibb.co/nRSfgzc/github1.png" alt="github1" border="0"></a>
 
-**Note: The next steps can be used for all project's executions.**
+2. Go to **_Local Disk C->WAMP64->WWW_** and unzipped the project.
 
-2. Once you've unzipped it, Go to **_Local Disk C->WAMP64->WWW_** and create a folder. For example, **"xsstest"** (It's important to avoid spaces and remember your folder's name).
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/7p8PP1B/showwww.png" alt="showwww" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/jJHrB0y/Capture5.png" alt="Capture5" border="0"></a>
+3. Now you can test any project (Make sure Wampserver is running); To try any project copy one of the next URL on your browser:
 
-3. Now choose any folder from the project you've downloaded it, each folder has two more within, double-click on any of them and copy everything what's inside and copy into "xsstest".
+http://localhost/Security-main/XSS/NonProtection_XSS/
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/XpFcWTC/Capture6-1.png" alt="Capture6-1" border="0"></a>
+http://localhost/Security-main/XSS/Protection_XSS/
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/VV1YJvN/Capture6-2.png" alt="Capture6-2" border="0"></a>
+http://localhost/Security-main/SQL_Injection/NonProtection_SQL_Injection/
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/zQVj9xT/Capture6-3.png" alt="Capture6-3" border="0"></a>
+http://localhost/Security-main/SQL_Injection/Protection_SQL_Injection/
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/rmHR2yg/Capture6-4.png" alt="Capture6-4" border="0"></a>
+http://localhost/Security-main/CSRF/NonProtection_CSRF/
 
-4. Finally write **localhost/<your folder's name>** on your browser and you'll see the web application 
-
-<a href="https://ibb.co/XjsQ04p"><img src="https://i.ibb.co/n6cGd0f/Capture7.png" alt="Capture7" border="0"></a>
-
-<a href="https://ibb.co/nPNvpyB"><img src="https://i.ibb.co/HhfsZyC/Capture7final.png" alt="Capture7final" border="0"></a>
-
+http://localhost/Security-main/CSRF/Protection_CSRF/
