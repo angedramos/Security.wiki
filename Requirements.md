@@ -27,29 +27,59 @@
 _If it does not work, **restart all services** or use another program:_
 Xampp -> https://www.apachefriends.org/es/download.html 
 
-4. Create a database, go to http://127.0.0.1/phpmyadmin/ and write in username **root** and we’ll get access:
+4. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
 
-5. Click on **New**, write the name **products** and create it.
+5. To create a Database click on **New**.
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
 
-6. Click on "products", then click (Below products) on "New" to create a new table:
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/HBjsdFJ/databases-creation.png" alt="databases-creation" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/R0Q1gxP/Capture2.png" alt="Capture2" border="0"></a>
+And write a name to create it (You need to create 3 Databases with next 3 ones):
 
-7. Create a table named "modernproducts" by clicking on save after filling necessary blanks as Image shows next (This table will be used for XSS Example):
+* **_products_xss_**
 
-<a href="https://ibb.co/N9dqF25"><img src="https://i.ibb.co/F5L1h42/Capture3.png" alt="Capture3" border="0"></a>
+* **_products_sql_**
 
-8. Repeat the process from "6." and create a new table named "oldproducts" as Image shows next (This table will be used for SQL Injection Example):
+* **_products_csrf_**
 
-<a href="https://ibb.co/J7LZJD5"><img src="https://i.ibb.co/PhpkHqw/Capture4.png" alt="Capture4" border="0"></a>
+It should look like this:
 
-9. Repeat the process from "6." and create a new table named "variantproducts" as Image shows next (This table will be used for CSRF Example):
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Z6RCWJz/listDB.png" alt="listDB" border="0"></a>
 
-<a href="https://ibb.co/Bjd9vMd"><img src="https://i.ibb.co/xGPNwTP/Capture8.png" alt="Capture8" border="0"></a>
+Now, there are 2 ways to create a table in a Database:
+
+### _**First Way:**_
+
+Click on Any Database created and go to SQL
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/yQq10sp/table-creation.png" alt="table-creation" border="0"></a>
+
+_Now copy the next code_:
+
+DROP TABLE IF EXISTS `product`;
+CREATE TABLE IF NOT EXISTS `product` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `title` varchar(200) NOT NULL,
+  `description` varchar(500) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+<a href="https://ibb.co/TbZbCvZ"><img src="https://i.ibb.co/4YcYQmc/table-creation2.png" alt="table-creation2" border="0"></a>
+
+and click on "**Go**" to create a table (Repeat this process on the other Databases)
+
+### _**Second Way:**_
+
+Click on Any database, on structure write: "**product**" in name and #**Columns** = 3 
+
+<a href="https://ibb.co/5L29gqp"><img src="https://i.ibb.co/Wfs34S8/table-creationlong.png" alt="table-creationlong" border="0"></a> 
+
+Now, follow the next Image and create it (Repeat this process on the other Databases)
+
+<a href="https://ibb.co/1TJw05v"><img src="https://i.ibb.co/FzqjhMx/table-creation2long.png" alt="table-creation2long" border="0"></a>
 
 # Execution
 
