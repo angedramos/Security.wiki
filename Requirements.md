@@ -24,7 +24,7 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
 _If it does not work, **restart all services** or use another program:_
-Xampp -> https://www.apachefriends.org/es/download.html (Check its installation and configuration clicking [here](https://github.com/angedramos/Security/wiki/XAMPP,-an-alternative-of-WampServer)) 
+Xampp -> https://www.apachefriends.org/es/download.html (Check its installation and configuration by clicking [here](https://github.com/angedramos/Security/wiki/XAMPP,-an-alternative-of-WampServer)) 
 
 4. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
 
