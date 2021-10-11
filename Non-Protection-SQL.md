@@ -23,8 +23,6 @@ If we save it and go to **http://127.0.0.1/phpmyadmin/** (_if it's necessary, wr
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/gM5MR3G/sqlcambio2.png" alt="sqlcambio2" border="0"></a>
 
-We'll see one of our Database table has changed.
-
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/FYLbRRz/sqlcambio.png" alt="sqlcambio" border="0"></a>
+We'll see the table named "**product**" has changed to "**hacked**" in the Database "**products_sql**".
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/92LBr2q/sqlcambio3.png" alt="sqlcambio3" border="0"></a>
