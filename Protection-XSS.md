@@ -20,4 +20,4 @@ If we save it and go to "All Registered Products", WA removed labels "<script>"
 
 We use this function **_strip_tags_** which will retire HTML and PHP labels from a string, in this case, from description field
 
-<a href="https://ibb.co/XC61hGV"><img src="https://i.ibb.co/crR0Gsx/Capture3.png" alt="Capture3" border="0"></a>
+<a href="https://ibb.co/7CjntJS"><img src="https://i.ibb.co/2hWv37F/codexss.png" alt="codexss" border="0"></a>
