@@ -1,4 +1,4 @@
-First, download it according to your O.S
+First, download it according to your O.S (Recommended to download version 7.3)
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/RPQt9qy/xampp1.png" alt="xampp1" border="0"></a>
 
