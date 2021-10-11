@@ -24,7 +24,7 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
 _If it does not work, **restart all services** or use another program:_
-Xampp -> https://www.apachefriends.org/es/download.html (Check its installation and configuration clicking here ) 
+Xampp -> https://www.apachefriends.org/es/download.html (Check its installation and configuration clicking [here](https://github.com/angedramos/Security/wiki/XAMPP,-an-alternative-of-WampServer)) 
 
 4. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
 
@@ -86,7 +86,7 @@ Now, follow the next Image and create it (Repeat this process on the other Datab
 
 <a href="https://ibb.co/6N5bngP"><img src="https://i.ibb.co/nRSfgzc/github1.png" alt="github1" border="0"></a>
 
-2. Go to **_Local Disk C->WAMP64->WWW_** and unzipped the project.
+2. Go to **_Local Disk C->WAMP64->WWW_** and unzip the project (If you're using Xampp, unzip the project in _Local Disk C->XAMPP->HTDOCS_).
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7p8PP1B/showwww.png" alt="showwww" border="0"></a>
 
