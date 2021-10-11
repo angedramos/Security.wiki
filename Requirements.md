@@ -35,8 +35,6 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/HBjsdFJ/databases-creation.png" alt="databases-creation" border="0"></a>
-
 And write a name to create it (You need to create 3 Databases with next 3 ones):
 
 * **_products_xss_**
@@ -44,6 +42,8 @@ And write a name to create it (You need to create 3 Databases with next 3 ones):
 * **_products_sql_**
 
 * **_products_csrf_**
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/HBjsdFJ/databases-creation.png" alt="databases-creation" border="0"></a>
 
 It should look like this:
 
