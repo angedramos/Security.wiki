@@ -1,4 +1,4 @@
-First, make sure Wampserver is running copy this link on your browser:
+First, make sure Wampserver is running and copy this link on your browser:
 
 _http://localhost/Security-main/XSS/NonProtection_XSS/_
 
