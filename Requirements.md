@@ -70,6 +70,16 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 and click on "**Go**" to create a table (Repeat this process on the other Databases)
 
+_Note: If you're using Xampp, copy this one:_
+
+DROP TABLE IF EXISTS `product`;
+CREATE TABLE IF NOT EXISTS `product` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `title` varchar(200) NOT NULL,
+  `description` varchar(500) NOT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
 ### _**Second Way:**_
 
 Click on Any database, on structure write: "**product**" in name and #**Columns** = 3 
