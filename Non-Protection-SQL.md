@@ -26,3 +26,15 @@ If we save it and go to **http://127.0.0.1/phpmyadmin/** (_if it's necessary, wr
 We'll see the table named "**product**" has changed to "**hacked**" in the Database "**products_sql**".
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/92LBr2q/sqlcambio3.png" alt="sqlcambio3" border="0"></a>
+
+_Tip: if you want change the table's name back, click on table "hacked":_
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/92LBr2q/sqlcambio3.png" alt="sqlcambio3" border="0"></a>
+
+Go to operations
+
+<a href="https://ibb.co/njGzrDD"><img src="https://i.ibb.co/RcFz2CC/rename1.png" alt="rename1" border="0"></a>
+
+and write "**_product_**" in rename table to
+
+<a href="https://ibb.co/cJjXJwc"><img src="https://i.ibb.co/31nY1vy/rename2.png" alt="rename2" border="0"></a>
