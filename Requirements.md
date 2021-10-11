@@ -104,3 +104,12 @@ http://localhost/Security-main/SQL_Injection/Protection_SQL_Injection/
 http://localhost/Security-main/CSRF/NonProtection_CSRF/
 
 http://localhost/Security-main/CSRF/Protection_CSRF/
+
+To know more about hacking techniques applied on these projects follow the next links:
+
+
+Protection-XSS
+Non-protectioN-SQLInjection
+Protection-SQLInjection
+Non-protection-CSRF
+Protection-CSRF
