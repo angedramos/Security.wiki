@@ -1,3 +1,7 @@
+First, make sure Wampserver is running copy this link on your browser:
+
+_http://localhost/Security-main/XSS/NonProtection_XSS/_
+
 To start with the example just click where the WA(Web Application) indicates.
 
 <a href="https://ibb.co/tCwQ0vX"><img src="https://i.ibb.co/3h54xjz/n1.png" alt="n1" border="0"></a>
