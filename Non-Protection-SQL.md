@@ -10,7 +10,7 @@ _In this section we'll show how vulnerable is this web application by injecting 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
-4. Copy the next commands on its respective blank:
+4. Copy the next commands on its respective blanks:
 
 Title Field
 
