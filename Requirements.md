@@ -1,7 +1,7 @@
 # Introduction
 
-In this section we're gonna set up all necessary programs to run projects.
-We'll be using **Wampserver** or **Xampp** as a Database Management.
+_In this section we're gonna set up all necessary programs to run projects._
+_We'll be using **Wampserver** or **Xampp** as a Database Management._
 
 # Installation
 
