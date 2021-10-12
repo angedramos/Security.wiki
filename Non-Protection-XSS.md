@@ -1,22 +1,33 @@
-First, make sure Wampserver is running and copy this link on your browser:
+In this section we'll show how vulnerable is this web application by injecting Malicious Javascript code.
 
-_http://localhost/Security-main/XSS/NonProtection_XSS/_
+## Execution
 
-To start with the example just click where the WA(Web Application) indicates.
+1. Make sure Wampserver or Xampp is running.
 
-<a href="https://ibb.co/tCwQ0vX"><img src="https://i.ibb.co/3h54xjz/n1.png" alt="n1" border="0"></a>
+2. Copy this link on your browser: _http://localhost/Security-main/XSS/NonProtection_XSS/_
 
-You'll see a simple form where both inputs are required.
+3. You'll see a simple form about adding a product.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/yBgsCtX/n2.png" alt="n2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Dkdgd96/n1.png" alt="n1" border="0"></a>
 
-Now, Most of modern browsers are protected against XSS (as Chrome, Safari, etc...) but if you're using an old one, then XSS 
-could be operational.
+4. Write whatever you want on Title Field and copy the next code on Description Field:
 
-As you can see, we're trying to send a script where description input is.
- 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/SxqqLD6/n3.png" alt="n3" border="0"></a>
+`<script>alert('Hi, Lack of Security');</script>`
 
-If we save it and go to "All registered products", we'll see that script was executed which it's a big risk for this WA if it manages sensitives data like Password, Credit Number, etc. This type of attack is an "Stored XSS" because the script is kept in server.
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/NLqyfB1/n2.png" alt="n2" border="0"></a>
+
+5. Save and click on _"All Registered Products"_
 
 <a href="https://ibb.co/dGRN5bn"><img src="https://i.ibb.co/RzqXDhL/n4.png" alt="n4" border="0"></a>
+
+You'll see that script was executed which it's a big risk for this Web Application if manages sensitives data like Password, Credit Number, etc. This type of attack is an "_Stored XSS_" because the script is kept in server, So we need to delete that data stored in the Database.
+
+6. Go to http://127.0.0.1/phpmyadmin/, click on "**products_xss**", then click on "**product**"
+
+<a href="https://ibb.co/1mVKCqr"><img src="https://i.ibb.co/6WhbKPH/deletexss.png" alt="deletexss" border="0"></a>
+
+7. Finally, click on **Delete**
+
+<a href="https://ibb.co/wctGrWh"><img src="https://i.ibb.co/XYH0ksx/deletexss2.png" alt="deletexss2" border="0"></a>
+
+
