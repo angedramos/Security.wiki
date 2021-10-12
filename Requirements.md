@@ -95,9 +95,9 @@ _In this section we're gonna create Databases and tables to store all data that 
 
 1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/k5ZW9H7/phpmyadmin.png" alt="phpmyadmin" border="0"></a>
 
-2. To create a Database click on **New**.
+2. To create a Database click on **New**, write the name and click on **create**.
 
 _Note: You need to create 3 Databases with these names:_
 
@@ -107,11 +107,7 @@ _Note: You need to create 3 Databases with these names:_
 
 * **_products_csrf_**
 
-<a href="https://ibb.co/FVxRWJv"><img src="https://i.ibb.co/GTxzJkw/phpnew.png" alt="phpnew" border="0"></a>
-
-3. Write a name and click on **create**:
-
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/HBjsdFJ/databases-creation.png" alt="databases-creation" border="0"></a>
+<a href="https://ibb.co/BTwHRsT"><img src="https://i.ibb.co/ZcNRCTc/createdatabsse.png" alt="createdatabsse" border="0"></a>
 
 After creating 3 Databases, It should look like this on the Left Side of PhpMyAdmin:
 
@@ -143,11 +139,22 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 ### _**Second Way:**_
 
-1. Click on one of the Database you created, on "Structure" tab search for a section named "Create a table" and write: "**product**" in name field and #**Columns** = 3 
+1. Click on one of the Database you created, on "Structure" tab search for a section named "Create table" and write: "**product**" in name field and #**Columns** = 3, finally click on "**Go**" 
 
 <a href="https://ibb.co/Y0JG8Tb"><img src="https://i.ibb.co/MBKLp59/longway.png" alt="longway" border="0"></a>
 
 2. Fill the blanks based on the Next Image and click on Save
+
+`1.id`
+`2.INT`
+`3.title`
+`4.VARCHAR`
+`5.description`
+`6.VARCHAR`
+`7.200`
+`8.500`
+`9.Click on A_I`
+`10.Click on "Save"`
 
 <a href="https://ibb.co/FK3LrcF"><img src="https://i.ibb.co/564g0CP/longway2.png" alt="longway2" border="0"></a>
 
