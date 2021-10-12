@@ -1,4 +1,58 @@
+# Introduction
+
+In this section we're gonna set up all necessary programs to run projects.
+We'll be using **Wampserver** or **Xampp** as a Database Management.
+
+# Installation
+
+_Note_: _Just install Wampserver or Xampp, it's not recommended to have both_
+
+## Xampp
+
+1. To install Xampp click on this link: https://www.apachefriends.org/es/download.html and search the installer for your current O.S (Recommended to download version 7.3)
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/RPQt9qy/xampp1.png" alt="xampp1" border="0"></a>
+
+2. Once you've downloaded it, execute it and click on Next:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/fMn6LrQ/xampp0.png" alt="xampp0" border="0"></a>
+
+3.Click on next (Make sure that everything is selected)
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/q98GTnw/xampp2.png" alt="xampp2" border="0"></a>
+
+4. It's recommended to install it on **C: Folder** but you can change its installation Folder.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/yqfSjDJ/xampp3.png" alt="xampp3" border="0"></a>
+
+5. Finally select the language(English) and click on Next to Install
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/17cgLFN/xampp02.png" alt="xampp02" border="0"></a>
+
+_Note: If firewall blocks any component, just allow access._
+
+5. Find on your taskbar the Xampp icon (it may be on hidden icons) or write Xampp on your searcher and open it:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/kSnCfqf/xampp4medio.png" alt="xampp4medio" border="0"></a>
+
+<a href="https://ibb.co/vdw6Kmf"><img src="https://i.ibb.co/5jMgfvC/xampp4nuevofin.png" alt="xampp4nuevofin" border="0"></a>
+
+6. Active Apache and MySQL by clicking on **Start** 
+
+<a href="https://ibb.co/Y3KwWQv"><img src="https://i.ibb.co/SP1Gxyq/xampp4.png" alt="xampp4" border="0"></a>
+
+Note: Make sure **Apache** and **MySQL** are Colored Green once you've clicked Start So wait for a seconds.
+
+<a href="https://ibb.co/SvpspDN"><img src="https://i.ibb.co/h8v7vxs/xamppcheck.png" alt="xamppcheck" border="0"></a>
+
+To check if it's working copy this link: http://localhost/dashboard/ on your browser to see the dashboard provided by Xampp
+
+This is what it must show:
+
+<a href="https://ibb.co/3CHZHBQ"><img src="https://i.ibb.co/Vq84825/finally.png" alt="finally" border="0"></a>
+
 ## Wampserver
+
 1. Get Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions (x86 and x64):
 
 <a href="https://ibb.co/RydxFy2"><img src="https://i.ibb.co/FVCSrV6/Wamplibraries.png" alt="Wamplibraries" border="0"></a>
@@ -19,22 +73,33 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/26QnW6Y/googlecapture.png" alt="googlecapture" border="0"></a>
 
-3. Start WampServer and wait for a few minutes until all services are running (green color means it):
+3. Finish the Installation.
+
+4. Find Wampserver icon on your taskbar or searcher.
+
+<a href="https://ibb.co/VSXFDDV"><img src="https://i.ibb.co/gTs0wwy/wamp1.png" alt="wamp1" border="0"></a>
+
+Click on the Icon then click on "**Start All Services**" and wait for a few minutes until all services are running (green color means it):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
-_If it does not work, **restart all services** or use another program:_
-Xampp -> https://www.apachefriends.org/es/download.html (Check its installation and configuration by clicking [here](https://github.com/angedramos/Security/wiki/XAMPP,-an-alternative-of-WampServer)) 
+_If it does not work, **restart all services**_.
 
-4. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
+To check if it's working just copy http://localhost/ on your browser, this is what it must show:
+
+<a href="https://ibb.co/94ykMCw"><img src="https://i.ibb.co/dpkwhzb/wampcheck.png" alt="wampcheck" border="0"></a>
+
+## Databases and Tables Creation
+
+_In this section we're gonna create Databases and tables to store all data that we use to test projects_
+
+1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
 
-5. To create a Database click on **New**.
+2. To create a Database click on **New**.
 
-<a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
-
-And write a name to create it (You need to create 3 Databases with next 3 ones):
+_Note: You need to create 3 Databases with these names:_
 
 * **_products_xss_**
 
@@ -42,21 +107,27 @@ And write a name to create it (You need to create 3 Databases with next 3 ones):
 
 * **_products_csrf_**
 
+<a href="https://ibb.co/FVxRWJv"><img src="https://i.ibb.co/GTxzJkw/phpnew.png" alt="phpnew" border="0"></a>
+
+3. Write a name and click on **create** it :
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/HBjsdFJ/databases-creation.png" alt="databases-creation" border="0"></a>
 
-It should look like this:
+After creating 3 Databases, It should look like this on the Left Side of PhpMyAdmin:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Z6RCWJz/listDB.png" alt="listDB" border="0"></a>
 
 Now, there are 2 ways to create a table in a Database:
 
+_(You'll need to repeat the process in the other Databases)_
+
 ### _**First Way:**_
 
-Click on Any Database created and go to SQL
+1. Click on one of the Database you created and go to SQL Tab
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/yQq10sp/table-creation.png" alt="table-creation" border="0"></a>
 
-_Now copy the next code_:
+2. Now copy the next code:
 
 DROP TABLE IF EXISTS `product`;
 CREATE TABLE IF NOT EXISTS `product` (
@@ -64,35 +135,25 @@ CREATE TABLE IF NOT EXISTS `product` (
   `title` varchar(200) NOT NULL,
   `description` varchar(500) NOT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+);
 
 <a href="https://ibb.co/TbZbCvZ"><img src="https://i.ibb.co/4YcYQmc/table-creation2.png" alt="table-creation2" border="0"></a>
 
-and click on "**Go**" to create a table (Repeat this process on the other Databases)
-
-_Note: If you're using Xampp, copy this one:_
-
-DROP TABLE IF EXISTS `product`;
-CREATE TABLE IF NOT EXISTS `product` (
-  `id` int NOT NULL AUTO_INCREMENT,
-  `title` varchar(200) NOT NULL,
-  `description` varchar(500) NOT NULL,
-  PRIMARY KEY (`id`)
-) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+3. Click on "**Go**" to create a table
 
 ### _**Second Way:**_
 
-Click on Any database, on structure write: "**product**" in name and #**Columns** = 3 
+1. Click on one of the Database you created, on "Structure" tab search for a section named "Create a table" and write: "**product**" in name field and #**Columns** = 3 
 
 <a href="https://ibb.co/5L29gqp"><img src="https://i.ibb.co/Wfs34S8/table-creationlong.png" alt="table-creationlong" border="0"></a> 
 
-Now, follow the next Image and create it (Repeat this process on the other Databases)
+2. Fill the blanks based on the Next Image
 
 <a href="https://ibb.co/1TJw05v"><img src="https://i.ibb.co/FzqjhMx/table-creation2long.png" alt="table-creation2long" border="0"></a>
 
 # Execution
 
-1. Download de project from GitHub (Download it as a .zip): https://github.com/angedramos/Security 
+1. Go to https://github.com/angedramos/Security, click Download de project from GitHub (Download it as a .zip): 
 
 <a href="https://ibb.co/6N5bngP"><img src="https://i.ibb.co/nRSfgzc/github1.png" alt="github1" border="0"></a>
 
