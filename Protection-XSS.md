@@ -1,20 +1,24 @@
-First, make sure Wampserver is running and copy this link on your browser:
+In this section we're gonna show how to protect against XSS so all our data is safe.
 
-http://localhost/Security-main/XSS/Protection_XSS/
+## Execution
 
-Click where WA indicaties:
+1. Make sure Wampserver or Xampp is running
 
-<a href="https://ibb.co/tCwQ0vX"><img src="https://i.ibb.co/3h54xjz/n1.png" alt="n1" border="0"></a>
+2. Copy this link on your browser: http://localhost/Security-main/XSS/Protection_XSS/
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/yBgsCtX/n2.png" alt="n2" border="0"></a>
+3. You'll see a simple form about adding a product.
 
-Now try to enter a script on Description Field
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Dkdgd96/n1.png" alt="n1" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/XY1qNHR/Capture.png" alt="Capture" border="0"></a>
+4. Write whatever you want on Title Field and copy the next code on Description Field:
 
-If we save it and go to "All Registered Products", WA removed labels "<script>"
+`<script>alert('Hi, Lack of Security');</script>`
+
+5. Save and click on _"All Registered Products"_
 
 <a href="https://ibb.co/frb5Yxh"><img src="https://i.ibb.co/bNxZgKS/Capture2.png" alt="Capture2" border="0"></a>
+
+As you can see, Web application removed labels "**<script>**"
 
 **What's the Difference?**
 
