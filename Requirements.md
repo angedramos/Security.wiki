@@ -166,7 +166,7 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7p8PP1B/showwww.png" alt="showwww" border="0"></a>
 
-4. Now you can test any project (Make sure Wampserver is running); To try any project copy one of the next URLs on your browser:
+4. Now you can test any project (Make sure Wampserver or Xampp is running); To try any project copy one of the next URLs on your browser:
 
 **_http://localhost/Security-main/XSS/NonProtection_XSS/_**
 
