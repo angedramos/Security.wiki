@@ -157,11 +157,16 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 <a href="https://ibb.co/VMV9Xfk"><img src="https://i.ibb.co/Dw4W30j/githubss.png" alt="githubss" border="0"></a>
 
-2. Go to **_Local Disk C->WAMP64->WWW_** and unzip the project (If you're using Xampp, unzip the project in _Local Disk C->XAMPP->HTDOCS_).
+2. Now copy the .zip file you've downloaded it depending on your Database Management:
+
+* If you're using Wampserver go to **_Local Disk C-> WAMP64-> WWW_** 
+* If you're using Xampp go to _**Local Disk C-> XAMPP-> HTDOCS**_
+
+3. Paste the .zip file and unzip it
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7p8PP1B/showwww.png" alt="showwww" border="0"></a>
 
-3. Now you can test any project (Make sure Wampserver is running); To try any project copy one of the next URLs on your browser:
+4. Now you can test any project (Make sure Wampserver is running); To try any project copy one of the next URLs on your browser:
 
 **_http://localhost/Security-main/XSS/NonProtection_XSS/_**
 
