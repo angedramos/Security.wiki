@@ -109,7 +109,7 @@ _Note: You need to create 3 Databases with these names:_
 
 <a href="https://ibb.co/FVxRWJv"><img src="https://i.ibb.co/GTxzJkw/phpnew.png" alt="phpnew" border="0"></a>
 
-3. Write a name and click on **create** it :
+3. Write a name and click on **create**:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/HBjsdFJ/databases-creation.png" alt="databases-creation" border="0"></a>
 
