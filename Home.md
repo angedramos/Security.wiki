@@ -15,6 +15,18 @@ To know more about SQL Injection see this link:
 * **CSRF** (Cross-Site Request Forgery): This type of injection forces an end user to execute unwanted actions on a web application in which they’re currently authenticated. With a little help of social engineering (such as sending a link via email or chat), an attacker may trick the users of a web application into executing actions of the attacker’s choosing.
 To know more about CSRF see this link: [CSRF](https://owasp.org/www-community/attacks/csrf).
 
-_**Next, You'll see an example created on PHP with no framework.**_
+**_To know how we applied these hacking techniques just click on any of the next links:_**
+
+* [Non-protection-XSS](https://github.com/angedramos/Security/wiki/Non-Protection-XSS)
+
+* [Protection-XSS](https://github.com/angedramos/Security/wiki/Protection-XSS)
+
+* [Non-protection-SQLInjection](https://github.com/angedramos/Security/wiki/Non-Protection-SQL)
+
+* [Protection-SQLInjection](https://github.com/angedramos/Security/wiki/Protection-SQL)
+
+* [Non-protection-CSRF](https://github.com/angedramos/Security/wiki/Non-Protection-CSRF)
+
+* [Protection-CSRF](https://github.com/angedramos/Security/wiki/Protection-CSRF)
 
 It's recommended to check "**[Requirements](https://github.com/angedramos/Security/wiki/Requirements)**" Section First.
