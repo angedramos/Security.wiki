@@ -119,13 +119,13 @@ After creating 3 Databases, It should look like this on the Left Side of PhpMyAd
 
 Now, there are 2 ways to create a table in a Database:
 
-_(You'll need to repeat the process in the other Databases)_
+_(You'll need to repeat the process in the other Databases you've just created)_
 
 ### _**First Way:**_
 
 1. Click on one of the Database you created and go to SQL Tab
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/yQq10sp/table-creation.png" alt="table-creation" border="0"></a>
+<a href="https://ibb.co/1M9tbyH"><img src="https://i.ibb.co/3v09k6t/Capturefirst.png" alt="Capturefirst" border="0"></a>
 
 2. Now copy the next code:
 
@@ -145,11 +145,11 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 1. Click on one of the Database you created, on "Structure" tab search for a section named "Create a table" and write: "**product**" in name field and #**Columns** = 3 
 
-<a href="https://ibb.co/5L29gqp"><img src="https://i.ibb.co/Wfs34S8/table-creationlong.png" alt="table-creationlong" border="0"></a> 
+<a href="https://ibb.co/Y0JG8Tb"><img src="https://i.ibb.co/MBKLp59/longway.png" alt="longway" border="0"></a>
 
 2. Fill the blanks based on the Next Image and click on Save
 
-<a href="https://ibb.co/1TJw05v"><img src="https://i.ibb.co/FzqjhMx/table-creation2long.png" alt="table-creation2long" border="0"></a>
+<a href="https://ibb.co/FK3LrcF"><img src="https://i.ibb.co/564g0CP/longway2.png" alt="longway2" border="0"></a>
 
 # Execution
 
@@ -157,7 +157,7 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 <a href="https://ibb.co/VMV9Xfk"><img src="https://i.ibb.co/Dw4W30j/githubss.png" alt="githubss" border="0"></a>
 
-2. Now copy the .zip file you've downloaded it depending on your Database Management:
+2. Now copy the .zip file you've downloaded and go to the folder depending on the Database Management you're using:
 
 * If you're using Wampserver go to **_Local Disk C-> WAMP64-> WWW_** 
 * If you're using Xampp go to _**Local Disk C-> XAMPP-> HTDOCS**_
