@@ -147,15 +147,15 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 <a href="https://ibb.co/5L29gqp"><img src="https://i.ibb.co/Wfs34S8/table-creationlong.png" alt="table-creationlong" border="0"></a> 
 
-2. Fill the blanks based on the Next Image
+2. Fill the blanks based on the Next Image and click on Save
 
 <a href="https://ibb.co/1TJw05v"><img src="https://i.ibb.co/FzqjhMx/table-creation2long.png" alt="table-creation2long" border="0"></a>
 
 # Execution
 
-1. Go to https://github.com/angedramos/Security, click Download de project from GitHub (Download it as a .zip): 
+1. Go to https://github.com/angedramos/Security, click on **_Code_** and click on **Download ZIP**: 
 
-<a href="https://ibb.co/6N5bngP"><img src="https://i.ibb.co/nRSfgzc/github1.png" alt="github1" border="0"></a>
+<a href="https://ibb.co/VMV9Xfk"><img src="https://i.ibb.co/Dw4W30j/githubss.png" alt="githubss" border="0"></a>
 
 2. Go to **_Local Disk C->WAMP64->WWW_** and unzip the project (If you're using Xampp, unzip the project in _Local Disk C->XAMPP->HTDOCS_).
 
