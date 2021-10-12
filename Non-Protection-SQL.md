@@ -32,23 +32,23 @@ This happens because you just rename the table from _"product"_ to _"hacked"_
 
 6. Go to **http://127.0.0.1/phpmyadmin/** and check the Database "products_sql".
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/92LBr2q/sqlcambio3.png" alt="sqlcambio3" border="0"></a>
+<a href="https://ibb.co/wS8qgPy"><img src="https://i.ibb.co/6HGSwTY/n4.png" alt="n4" border="0"></a>
 
 We'll see the table named "**product**" has changed to "**hacked**", Now Changes its name back.
 
-7.
+7. Now click on "products_sql", then click on "hacked"
 
-_Tip: if you want change the table's name back, click on table "hacked":_
+<a href="https://ibb.co/wS8qgPy"><img src="https://i.ibb.co/6HGSwTY/n4.png" alt="n4" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/92LBr2q/sqlcambio3.png" alt="sqlcambio3" border="0"></a>
+8. Click on Operations Tab
 
-Go to operations
+<a href="https://ibb.co/2KZk77W"><img src="https://i.ibb.co/12zmff7/n45.png" alt="n45" border="0"></a>
 
-<a href="https://ibb.co/njGzrDD"><img src="https://i.ibb.co/RcFz2CC/rename1.png" alt="rename1" border="0"></a>
+9. Search for a section named "Table Options", erase the name "**hacked**" and write "**product", then click on "**Go**"**
 
-and write "**_product_**" in rename table to
+<a href="https://ibb.co/KLxkbfJ"><img src="https://i.ibb.co/LJdWYc3/n5.png" alt="n5" border="0"></a>
 
-<a href="https://ibb.co/cJjXJwc"><img src="https://i.ibb.co/31nY1vy/rename2.png" alt="rename2" border="0"></a>
+
 
 
 In this case, we're doing a Blind SQL Injection, which means that asks the database true or false questions and determines the answer based on the applications response.
