@@ -28,6 +28,6 @@ You'll see that script was executed which it's a big risk for this Web Applicati
 
 7. Finally, click on **Delete**
 
-<a href="https://ibb.co/wctGrWh"><img src="https://i.ibb.co/XYH0ksx/deletexss2.png" alt="deletexss2" border="0"></a>
+<a href="https://ibb.co/yqJbjpb"><img src="https://i.ibb.co/Wf1YJ0Y/deletexss2.png" alt="deletexss2" border="0"></a>
 
 
