@@ -29,4 +29,4 @@ To know more about CSRF see this link: [CSRF](https://owasp.org/www-community/at
 
 * [Protection-CSRF](https://github.com/angedramos/Security/wiki/Protection-CSRF)
 
-It's recommended to check "**[Requirements](https://github.com/angedramos/Security/wiki/Requirements)**" Section First.
+**Note**: _It's recommended to check **[Requirements](https://github.com/angedramos/Security/wiki/Requirements)** Section if you want to test them by yourself._
