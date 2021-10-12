@@ -164,7 +164,13 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 3. Paste the .zip file and unzip it
 
+_Wampserver_
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7p8PP1B/showwww.png" alt="showwww" border="0"></a>
+
+_Xampp_
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/ck7zCP3/xamppcarpeta.png" alt="xamppcarpeta" border="0"></a>
 
 4. Now you can test any project (Make sure Wampserver or Xampp is running); To try any project copy one of the next URLs on your browser:
 
