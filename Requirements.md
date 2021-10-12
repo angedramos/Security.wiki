@@ -91,7 +91,7 @@ To check if it's working just copy http://localhost/ on your browser, this is wh
 
 ## Databases and Tables Creation
 
-_In this section we're gonna create Databases and tables to store all data that we use to test projects_
+_In this section we're gonna create Databases and tables to store all data that we'll use to test projects_
 
 1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
 
