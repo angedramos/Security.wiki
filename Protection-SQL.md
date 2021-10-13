@@ -1,12 +1,16 @@
-First, make sure Wampserver is running and copy this link on your browser:
+_In this section we'll show how vulnerable is this web application by injecting SQL Code._
 
-http://localhost/Security-main/SQL_Injection/Protection_SQL_Injection/
+## Execution
 
-Click where the WA(Web Application) indicates.
+1. Make sure Wampserver or Xampp is running.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/zmCxB2R/1.png" alt="1" border="0"></a>
+2. Copy this link on your browser: _http://localhost/Security-main/SQL_Injection/NonProtection_SQL_Injection/_
 
-If we try to enter this:
+3. You'll see a simple form about adding a product.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
+
+4. Copy the next commands on its respective fields:
 
 Title Field
 
@@ -16,9 +20,11 @@ Description Field
 
 > **'; ALTER TABLE product RENAME Hacked; SELECT * FROM `product` where '1'='1**
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/gM5MR3G/sqlcambio2.png" alt="sqlcambio2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/vZVcmbP/n2.png" alt="n2" border="0"></a>
 
-If we save the last sentence, go to **[PHPMyAdmin](http://127.0.0.1/phpmyadmin/)** and reload it, we'll see there is no recent changes.
+5. Click on Save.
+
+6. Go to **http://127.0.0.1/phpmyadmin/** and check the Database "products_sql".
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Gd7mpb6/nuevo.png" alt="nuevo" border="0"></a>
 
