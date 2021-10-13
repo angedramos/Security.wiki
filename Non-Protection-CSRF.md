@@ -1,4 +1,4 @@
-_In this section we'll show how vulnerable is this web application if we don't authenticate the real user is who's entering the data._
+_In this section we'll show how vulnerable is this web application if we don't authenticate the real user who's entering the data._
 
 ## Execution
 
