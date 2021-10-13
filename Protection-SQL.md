@@ -4,7 +4,7 @@ _In this section we'll show how vulnerable is this web application by injecting 
 
 1. Make sure Wampserver or Xampp is running.
 
-2. Copy this link on your browser: _http://localhost/Security-main/SQL_Injection/NonProtection_SQL_Injection/_
+2. Copy this link on your browser: _http://localhost/Security-main/SQL_Injection/Protection_SQL_Injection/_
 
 3. You'll see a simple form about adding a product.
 
