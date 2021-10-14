@@ -25,6 +25,10 @@ the excepted Page.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/df3sMBn/addproduct.jpg" alt="addproduct" border="0"></a>
 
-7. 
+7. Click on "All Registered Products"
 
-<a href="https://ibb.co/XYnMgTg"><img src="https://i.ibb.co/Y05wMGM/4.png" alt="4" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/QC45CxH/n7.png" alt="n7" border="0"></a> 
+
+<a href="https://ibb.co/pXncz7V"><img src="https://i.ibb.co/zfNpRM9/n8.jpg" alt="n8" border="0"></a>
+
+**You were able to forge Original User's Identity by adding data from another place.**
