@@ -1,18 +1,22 @@
-First, make sure Wampserver is running and copy this link on your browser:
+_In this section we'll show how we can protect against a CSRF Attack_
 
-http://localhost/Security-main/CSRF/Protection_CSRF/
+## Execution
 
-Click where the WA(Web Application) indicates.
+1. Make sure Wampserver or Xampp is running.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/zmCxB2R/1.png" alt="1" border="0"></a>
+2. Copy this link on your browser: _http://localhost/Security-main/CSRF/Protection_CSRF/_
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/1f0cPyr/1.png" alt="1" border="0"></a>
+3. You'll see a simple form about adding a product.
 
-On your browser copy _**http://localhost/Security-main/CSRF/Protection_CSRF/hacker.php**_ and try to add a product.
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/D8jyc8r/2.png" alt="2" border="0"></a>
+4. Write _**http://localhost/Security-main/CSRF/Protection_CSRF/hacker.php**_ on another browser tab and you'll see a similar Web Application with remarkable differences.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/YjQdJsX/3.png" alt="3" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/J5H0bVZ/n1.png" alt="n1" border="0"></a>
+
+5. Add whatever you want and save it
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/8rzkRLc/n2.png" alt="n2" border="0"></a>
 
 When we try to save it, WA will show a message "CSRF Token Not Found", ¿Why?.
 Because this is the way to verify that all necessary data comes from the expected page and not from third ones.
