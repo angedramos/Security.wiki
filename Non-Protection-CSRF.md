@@ -21,7 +21,10 @@ the excepted Page.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/8rzkRLc/n2.png" alt="n2" border="0"></a>
 
-If you add a product from this Page, you'll be able see it in your database and **THAT'S A PROBLEM** because someone has forged the original user and
-server didn't notice.
+6. Click on "Add Product", this will redirect you to the original form
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/df3sMBn/addproduct.jpg" alt="addproduct" border="0"></a>
+
+7. 
 
 <a href="https://ibb.co/XYnMgTg"><img src="https://i.ibb.co/Y05wMGM/4.png" alt="4" border="0"></a>
