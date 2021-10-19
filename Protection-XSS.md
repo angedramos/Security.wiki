@@ -1,4 +1,4 @@
-In this section, we're gonna show how to protect against XSS so all our data is safe.
+In this section, we're going to show how to protect against XSS so all our data is safe.
 
 ## Execution
 
