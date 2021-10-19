@@ -9,7 +9,7 @@ _Note_: _Just install Wampserver or Xampp, it's not recommended to have both_
 
 ## Xampp
 
-1. To install Xampp click on this link: https://www.apachefriends.org/es/download.html and search the installer for your current O.S (Recommended to download version 7.3)
+1. To install Xampp click on this link: https://www.apachefriends.org/es/download.html and search the installer for your current O.S (We'll be using version 7.3)
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/RPQt9qy/xampp1.png" alt="xampp1" border="0"></a>
 
