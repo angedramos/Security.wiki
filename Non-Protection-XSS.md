@@ -10,17 +10,17 @@ In this section, we'll show how vulnerable is this web application by injecting 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Dkdgd96/n1.png" alt="n1" border="0"></a>
 
-4. Write whatever you want on Title Field and copy the next code on Description Field:
+4. Write whatever you want on Title Field and copy the following code on Description Field:
 
 `<script>alert('Hi, Lack of Security');</script>`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/NLqyfB1/n2.png" alt="n2" border="0"></a>
 
-5. Save and click on _"All Registered Products"_
+5. Save and click on _"All Registered Products"._
 
 <a href="https://ibb.co/dGRN5bn"><img src="https://i.ibb.co/RzqXDhL/n4.png" alt="n4" border="0"></a>
 
-You'll see that script was executed which it's a big risk for this Web Application if manages sensitives data like Password, Credit Number, etc. This type of attack is an "_Stored XSS_" because the script is kept in the server, So we need to delete that data stored in the Database.
+You'll see that script was executed which it's a considerable risk for this Web Application if manages sensitives data like Password, Credit Number, etc. This type of attack is a "_Stored XSS_" because the script is kept in the server, So we need to delete that data stored in the Database.
 
 6. Go to http://127.0.0.1/phpmyadmin/, click on "**products_xss**", then click on "**product**"
 
