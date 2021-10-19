@@ -1,4 +1,4 @@
-_In this section we'll show how vulnerable is this web application if we don't authenticate the real user who's entering the data._
+_In this section, we'll show how vulnerable is this web application if we don't authenticate the real user who's entering the data._
 
 ## Execution
 
@@ -10,7 +10,7 @@ _In this section we'll show how vulnerable is this web application if we don't a
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
-You can add a product with no trouble, the real thing is to prevent someone else can add a product from other place different to
+You can add a product with no trouble, the real thing is to prevent someone else can adding a product from other places different to
 the excepted Page.
 
 4. Write _**http://localhost/Security-main/CSRF/NonProtection_CSRF/hacker.php**_ on another browser tab and you'll see a similar Web Application with remarkable differences.
@@ -31,4 +31,4 @@ the excepted Page.
 
 <a href="https://ibb.co/pXncz7V"><img src="https://i.ibb.co/zfNpRM9/n8.jpg" alt="n8" border="0"></a>
 
-**You were able to forge Original User's Identity by adding data from another place.**
+**You were able to forge the Original User's Identity by adding data from another place.**
