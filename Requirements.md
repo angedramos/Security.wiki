@@ -5,11 +5,11 @@ _We'll be using **Wampserver** or **Xampp** as a Database Management._
 
 # Installation
 
-_Note_: _Install Wampserver or Xampp, it's not recommended to have both_
+_Note_: _Install Wampserver or Xampp, It's not recommended to have both_
 
 ## Xampp
 
-1. To install Xampp click on this link: https://www.apachefriends.org/es/download.html and search the installer for your current O.S (We'll be using version 7.3)
+1. To install Xampp, click on this link: https://www.apachefriends.org/es/download.html and search the installer for your current O.S (We'll be using version 7.3)
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/RPQt9qy/xampp1.png" alt="xampp1" border="0"></a>
 
@@ -25,7 +25,7 @@ _Note_: _Install Wampserver or Xampp, it's not recommended to have both_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/yqfSjDJ/xampp3.png" alt="xampp3" border="0"></a>
 
-5. Finally select the language and click on Next to Install
+5. Finally, select the language and click on Next to Install
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/17cgLFN/xampp02.png" alt="xampp02" border="0"></a>
 
@@ -45,9 +45,9 @@ Note: Make sure **Apache** and **MySQL** are colored green once you've clicked S
 
 <a href="https://ibb.co/SvpspDN"><img src="https://i.ibb.co/h8v7vxs/xamppcheck.png" alt="xamppcheck" border="0"></a>
 
-To check if it's working copy this link: http://localhost/dashboard/ on your browser to see the dashboard provided by Xampp
+To check if it's working, copy this link: http://localhost/dashboard/ on your browser to see the dashboard provided by Xampp.
 
-This is what it must show:
+So, this is what it must show:
 
 <a href="https://ibb.co/3CHZHBQ"><img src="https://i.ibb.co/Vq84825/finally.png" alt="finally" border="0"></a>
 
@@ -61,7 +61,7 @@ This is what it must show:
 
 * Choose the language.
 * Accept the license.
-* Choose these components: PHP, MariaDB, and MySQL
+* Choose these components: PHP, MariaDB, and MySQL.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6bSd2Mc/val2.png" alt="val2" border="0"></a>
 
@@ -79,19 +79,19 @@ This is what it must show:
 
 <a href="https://ibb.co/VSXFDDV"><img src="https://i.ibb.co/gTs0wwy/wamp1.png" alt="wamp1" border="0"></a>
 
-Click on the Icon then click on "**Start All Services**" and wait for a few minutes until all services are running (green color means it):
+Click on the icon, then click on "**Start All Services**" and wait for a few minutes until all services are running (green color means it):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
 _If it does not work, **restart all services**_.
 
-To check if it's working just copy http://localhost/ on your browser, this is what it must show:
+To check if it's working,  copy http://localhost/ on your browser. This is what it must show:
 
 <a href="https://ibb.co/94ykMCw"><img src="https://i.ibb.co/dpkwhzb/wampcheck.png" alt="wampcheck" border="0"></a>
 
 ## Databases and Tables Creation
 
-_In this section we're gonna create Databases and tables to store all data that we'll use to test projects_
+_In this section, we're going to create Databases and tables to store all data that we'll use to test projects_
 
 1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_*.
 
@@ -99,9 +99,9 @@ _In this section we're gonna create Databases and tables to store all data that 
 
 2. Click on "Go".
 
-3. To create a Database click on **New**, write the name and click on **create** (Leave the other fields as you see).
+3. To create a Database, click on **New**, write the name, and click on **create** (Leave the other fields as you see).
 
-_Note: You need to create 3 Databases with these names:_
+_Note: You need to create three Databases with these names:_
 
 * **_products_xss_**
 
@@ -115,7 +115,7 @@ After creating 3 Databases, It should look like this on the Left Side of PhpMyAd
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Z6RCWJz/listDB.png" alt="listDB" border="0"></a>
 
-Now, there are 2 ways to create a table in a Database:
+Now, there are two ways to create a table in a Database:
 
 _(You'll need to repeat the process in the other Databases you've just created)_
 
@@ -125,7 +125,7 @@ _(You'll need to repeat the process in the other Databases you've just created)_
 
 <a href="https://ibb.co/1M9tbyH"><img src="https://i.ibb.co/3v09k6t/Capturefirst.png" alt="Capturefirst" border="0"></a>
 
-2. Now copy the next code:
+2. Now copy the following code:
 
 DROP TABLE IF EXISTS `product`;
 CREATE TABLE IF NOT EXISTS `product` (
@@ -141,11 +141,11 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 ### _**Second Way:**_
 
-1. Click on one of the Databases you created, on the "Structure" tab search for a section named "Create table" and write: "**product**" in the name field and #**Columns** = 3, finally click on "**Go**" 
+1. Click on one of the Databases you created, on the "Structure" tab, search for a section named "Create table" and write: "**product**" in the name field and #**Columns** = 3, finally click on "**Go**" 
 
 <a href="https://ibb.co/Y0JG8Tb"><img src="https://i.ibb.co/MBKLp59/longway.png" alt="longway" border="0"></a>
 
-2. Fill the blanks based on the Next Image and click on Save
+2. Fill the blanks based on the Next Image and click on Save.
 
 `1.id`
 `2.INT`
@@ -170,8 +170,8 @@ _Note: Check [Installation](https://github.com/angedramos/Security/wiki/Requirem
 
 2. Now copy the .zip file you've downloaded and go to the folder depending on the Database Management you're using:
 
-* If you're using Wampserver go to **_Local Disk C-> WAMP64-> WWW_** 
-* If you're using Xampp go to _**Local Disk C-> XAMPP-> HTDOCS**_
+* If you're using Wampserver go to **_Folder's Installation you've chosen-> WAMP64-> WWW_** 
+* If you're using Xampp go to _**Folder's Installation you've chosen-> XAMPP-> HTDOCS**_
 
 3. Paste the .zip file and unzip it
 
@@ -183,7 +183,7 @@ _Xampp_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/ck7zCP3/xamppcarpeta.png" alt="xamppcarpeta" border="0"></a>
 
-4. Now you can test any project (Make sure Wampserver or Xampp is running); To try any project copy one of the next URLs on your browser:
+4. Now, you can test any project (Make sure Wampserver or Xampp is running); To try any project, copy one of the following URLs on your browser:
 
 **_http://localhost/Security-main/XSS/NonProtection_XSS/_**
 
@@ -197,7 +197,7 @@ _Xampp_
 
 **_http://localhost/Security-main/CSRF/Protection_CSRF/_**
 
-To know more about hacking techniques applied on these projects follow the next links:
+To know more about hacking techniques applied on these projects, follow the subsequent links:
 
 * [Non-Protection-XSS](https://github.com/angedramos/Security/wiki/Non-Protection-XSS)
 
