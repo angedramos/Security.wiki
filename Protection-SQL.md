@@ -10,7 +10,7 @@ _In this section, we'll show how vulnerable is this web application by injecting
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
-4. Copy the next commands on their respective fields:
+4. Copy the following commands on their respective fields:
 
 Title Field
 
@@ -30,7 +30,7 @@ Description Field
 
 What's the Difference?
 
-We use a function called _**mysqli_real_escape_string**_ which puts first reversed bars to many characters, this function should be used
+We use a function called _**mysqli_real_escape_string**_, which puts first reversed bars to many characters. This function should be used
 to make data secure to send a SQL query.
 
 <a href="https://ibb.co/F7DSkh3"><img src="https://i.ibb.co/NYy8gFC/codesql.png" alt="codesql" border="0"></a><
