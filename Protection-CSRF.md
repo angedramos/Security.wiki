@@ -1,4 +1,4 @@
-_In this section we'll show how we can protect against a CSRF Attack_
+_In this section, we'll show how we can protect against a CSRF Attack_
 
 ## Execution
 
@@ -25,14 +25,14 @@ Because this is the way to verify that all necessary data comes from the expecte
 
 _**What's the Difference?**_
 
-We generate a random code named "token"
+We generate a random code-named "token"
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/y8WMmqG/5.png" alt="5" border="0"></a>
 
-Now we put it in the respective HTML page with attribute "hidden"
+Now we put it in the respective HTML page with the attribute "hidden"
 
 <a href="https://ibb.co/ZTXXBg1"><img src="https://i.ibb.co/Bs33y6K/5-5.png" alt="5-5" border="0"></a>
 
-Finally validate if token exists and is equal to the generated one to execute the SQL Query.
+Finally, validate if the token exists and is equal to the generated one to execute the SQL Query.
 
 <a href="https://ibb.co/FKFRpYp"><img src="https://i.ibb.co/g3xkYWY/codecsrf.png" alt="codecsrf" border="0"></a>
