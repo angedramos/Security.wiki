@@ -41,7 +41,7 @@ _Note: If firewall blocks any component, just allow access._
 
 <a href="https://ibb.co/Y3KwWQv"><img src="https://i.ibb.co/SP1Gxyq/xampp4.png" alt="xampp4" border="0"></a>
 
-Note: Make sure **Apache** and **MySQL** are Colored Green once you've clicked Start So wait for a seconds.
+Note: Make sure **Apache** and **MySQL** are colored green once you've clicked Start so wait for a seconds.
 
 <a href="https://ibb.co/SvpspDN"><img src="https://i.ibb.co/h8v7vxs/xamppcheck.png" alt="xamppcheck" border="0"></a>
 
@@ -65,7 +65,7 @@ This is what it must show:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6bSd2Mc/val2.png" alt="val2" border="0"></a>
 
-* Choose folder destination (it should be Local Disk C) and then install.
+* Choose folder destination and then install.
 
 * Change the browser (**Optional step**): 
 
