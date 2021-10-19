@@ -1,4 +1,4 @@
-In this section, we're going to show how to protect against XSS so all our data is safe.
+In this section, we're going to show how to protect against XSS, so all our data is safe.
 
 ## Execution
 
@@ -20,7 +20,7 @@ In this section, we're going to show how to protect against XSS so all our data 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Fm4mwmg/Capture3.png" alt="Capture3" border="0"></a>
 
-As you can see, the Web application removed labels "**<script>**"
+As you can see, the Web application removed the labels "**<script>**."
 
 **What's the Difference?**
 
