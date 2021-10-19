@@ -93,11 +93,13 @@ To check if it's working just copy http://localhost/ on your browser, this is wh
 
 _In this section we're gonna create Databases and tables to store all data that we'll use to test projects_
 
-1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**, after clicking on "**Go**" we’ll get access:
+1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_*.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/k5ZW9H7/phpmyadmin.png" alt="phpmyadmin" border="0"></a>
 
-2. To create a Database click on **New**, write the name and click on **create** (Leave the other fields as you see).
+2. Click on "Go".
+
+3. To create a Database click on **New**, write the name and click on **create** (Leave the other fields as you see).
 
 _Note: You need to create 3 Databases with these names:_
 
