@@ -1,4 +1,4 @@
-_In this section, we'll show how vulnerable is this web application if we don't authenticate the real user who's entering the data._
+_In this section, we'll show how vulnerable is this web application if we don't authenticate the real user._
 
 ## Execution
 
@@ -10,10 +10,10 @@ _In this section, we'll show how vulnerable is this web application if we don't 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
-You can add a product with no trouble, the real thing is to prevent someone else can adding a product from other places different to
-the excepted Page.
+You can add a product with no trouble. The real thing is to prevent someone else can adding a product from other places different to
+the excepted page.
 
-4. Write _**http://localhost/Security-main/CSRF/NonProtection_CSRF/hacker.php**_ on another browser tab and you'll see a similar Web Application with remarkable differences.
+4. Write _**http://localhost/Security-main/CSRF/NonProtection_CSRF/hacker.php**_ on another browser tab, and you'll see a similar Web Application with remarkable differences.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/J5H0bVZ/n1.png" alt="n1" border="0"></a>
 
@@ -25,7 +25,7 @@ the excepted Page.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/df3sMBn/addproduct.jpg" alt="addproduct" border="0"></a>
 
-7. Click on "All Registered Products"
+7. Click on "All Registered Products".
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/QC45CxH/n7.png" alt="n7" border="0"></a> 
 
