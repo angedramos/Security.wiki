@@ -1,4 +1,4 @@
-_In this section, we'll show how we can protect against a CSRF Attack_
+_In this section, we'll show how we can protect against a CSRF Attack._
 
 ## Execution
 
@@ -10,15 +10,15 @@ _In this section, we'll show how we can protect against a CSRF Attack_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
-4. Write _**http://localhost/Security-main/CSRF/Protection_CSRF/hacker.php**_ on another browser tab and you'll see a similar Web Application with remarkable differences.
+4. Write _**http://localhost/Security-main/CSRF/Protection_CSRF/hacker.php**_ on another browser tab, and you'll see a similar Web Application with remarkable differences.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/J5H0bVZ/n1.png" alt="n1" border="0"></a>
 
-5. Add whatever you want and save it
+5. Add whatever you want and save it.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/8rzkRLc/n2.png" alt="n2" border="0"></a>
 
-When we try to save it, WA will show a message "CSRF Token Not Found", ¿Why?.
+When we try to save it, WA will show a message "CSRF Token Not Found" ¿Why?.
 Because this is the way to verify that all necessary data comes from the expected page and not from third ones.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6P3pKZN/4.png" alt="4" border="0"></a>
