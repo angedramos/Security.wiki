@@ -1,10 +1,10 @@
 Welcome to the Security wiki!
 
-This repository shows some of the most common hacking techniques and how to protect against them. The main objetive is to see how dangerous is avoiding the appropriate security methods to face this techniques whose can make a big trouble when it comes to protecting Sensitive Data:
+This repository shows some of the most common hacking techniques and how to protect against them. The main objective is to see how dangerous is avoiding the appropriate security methods to face these techniques whose can make big trouble when it comes to protecting Sensitive Data:
 
 These are some of the most known hacking techniques:
 
-* **XSS** (Cross-Site Scripting): It's a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end user.
+* **XSS** (Cross-Site Scripting): It's a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end-user.
 To know more about XSS see this link: 
 [XSS](https://owasp.org/www-community/attacks/xss/)
 
@@ -12,7 +12,7 @@ To know more about XSS see this link:
 To know more about SQL Injection see this link: 
 [SQL Injection](https://owasp.org/www-community/attacks/SQL_Injection)
 
-* **CSRF** (Cross-Site Request Forgery): This type of injection forces an end user to execute unwanted actions on a web application in which they’re currently authenticated. With a little help of social engineering (such as sending a link via email or chat), an attacker may trick the users of a web application into executing actions of the attacker’s choosing.
+* **CSRF** (Cross-Site Request Forgery): This type of injection forces an end user to execute unwanted actions on a web application in which they’re currently authenticated. With a little help from social engineering (such as sending a link via email or chat), an attacker may trick the users of a web application into executing actions of the attacker’s choosing.
 To know more about CSRF see this link: [CSRF](https://owasp.org/www-community/attacks/csrf).
 
 **_To know how we applied these hacking techniques just click on any of the next links:_**
