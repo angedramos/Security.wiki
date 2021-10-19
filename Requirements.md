@@ -25,7 +25,7 @@ _Note_: _Just install Wampserver or Xampp, it's not recommended to have both_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/yqfSjDJ/xampp3.png" alt="xampp3" border="0"></a>
 
-5. Finally select the language(English) and click on Next to Install
+5. Finally select the language and click on Next to Install
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/17cgLFN/xampp02.png" alt="xampp02" border="0"></a>
 
