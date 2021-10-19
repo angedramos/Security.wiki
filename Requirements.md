@@ -21,7 +21,7 @@ _Note_: _Just install Wampserver or Xampp, it's not recommended to have both_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/q98GTnw/xampp2.png" alt="xampp2" border="0"></a>
 
-4. It's recommended to install it on **C: Folder** but you can change its installation Folder.
+4. Select the installation Folder.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/yqfSjDJ/xampp3.png" alt="xampp3" border="0"></a>
 
