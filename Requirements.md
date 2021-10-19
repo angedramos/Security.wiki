@@ -97,7 +97,7 @@ _In this section we're gonna create Databases and tables to store all data that 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/k5ZW9H7/phpmyadmin.png" alt="phpmyadmin" border="0"></a>
 
-2. To create a Database click on **New**, write the name and click on **create**.
+2. To create a Database click on **New**, write the name and click on **create** (Leave the other fields as you see).
 
 _Note: You need to create 3 Databases with these names:_
 
