@@ -17,11 +17,11 @@ _Note_: _Just install Wampserver or Xampp, it's not recommended to have both_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/fMn6LrQ/xampp0.png" alt="xampp0" border="0"></a>
 
-3.Click on next (Make sure that everything is selected)
+3. Click on next (Make sure that everything is selected)
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/q98GTnw/xampp2.png" alt="xampp2" border="0"></a>
 
-4. Select the installation Folder.
+4. Select the installation folder.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/yqfSjDJ/xampp3.png" alt="xampp3" border="0"></a>
 
@@ -29,7 +29,7 @@ _Note_: _Just install Wampserver or Xampp, it's not recommended to have both_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/17cgLFN/xampp02.png" alt="xampp02" border="0"></a>
 
-_Note: If firewall blocks any component, just allow access._
+_Note: If the firewall blocks any component, just allow access._
 
 6. Find on your taskbar the Xampp icon (it may be on hidden icons) or write Xampp on your searcher and open it:
 
@@ -41,7 +41,7 @@ _Note: If firewall blocks any component, just allow access._
 
 <a href="https://ibb.co/Y3KwWQv"><img src="https://i.ibb.co/SP1Gxyq/xampp4.png" alt="xampp4" border="0"></a>
 
-Note: Make sure **Apache** and **MySQL** are colored green once you've clicked Start so wait for a seconds.
+Note: Make sure **Apache** and **MySQL** are colored green once you've clicked Start so wait for seconds.
 
 <a href="https://ibb.co/SvpspDN"><img src="https://i.ibb.co/h8v7vxs/xamppcheck.png" alt="xamppcheck" border="0"></a>
 
@@ -75,7 +75,7 @@ This is what it must show:
 
 3. Finish the Installation.
 
-4. Find Wampserver icon on your taskbar or searcher.
+4. Find the Wampserver icon on your taskbar or searcher.
 
 <a href="https://ibb.co/VSXFDDV"><img src="https://i.ibb.co/gTs0wwy/wamp1.png" alt="wamp1" border="0"></a>
 
@@ -139,7 +139,7 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 ### _**Second Way:**_
 
-1. Click on one of the Database you created, on "Structure" tab search for a section named "Create table" and write: "**product**" in name field and #**Columns** = 3, finally click on "**Go**" 
+1. Click on one of the Databases you created, on the "Structure" tab search for a section named "Create table" and write: "**product**" in the name field and #**Columns** = 3, finally click on "**Go**" 
 
 <a href="https://ibb.co/Y0JG8Tb"><img src="https://i.ibb.co/MBKLp59/longway.png" alt="longway" border="0"></a>
 
@@ -153,7 +153,7 @@ CREATE TABLE IF NOT EXISTS `product` (
 `6.VARCHAR`
 `7.200`
 `8.500`
-`9.Click on A_I`
+`9. Click on A_I`
 `10.Click on "Save"`
 
 <a href="https://ibb.co/FK3LrcF"><img src="https://i.ibb.co/564g0CP/longway2.png" alt="longway2" border="0"></a>
