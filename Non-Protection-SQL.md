@@ -1,4 +1,4 @@
-_In this section we'll show how vulnerable is this web application by injecting SQL Code._
+_In this section, we'll show how vulnerable is this web application by injecting SQL Code._
 
 ## Execution
 
@@ -10,7 +10,7 @@ _In this section we'll show how vulnerable is this web application by injecting 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
-4. Copy the next commands on its respective fields:
+4. Copy the next commands on their respective fields:
 
 Title Field
 
@@ -51,6 +51,6 @@ We'll see the table named "**product**" has changed to "**hacked**", Now Changes
 
 
 
-In this case, we're doing a Blind SQL Injection, which means that asks the database true or false questions and determines the answer based on the applications response.
+In this case, we're doing a Blind SQL Injection, which means that asks the database true or false questions and determines the answer based on the application's response.
 
-By adding this sentence it will executed more than one query and one of those is Rename a Database Table "product" to "Hacked".
+By adding this sentence it will execute more than one query and one of those is Rename a Database Table "product" to "Hacked".
