@@ -31,13 +31,13 @@ _Note_: _Just install Wampserver or Xampp, it's not recommended to have both_
 
 _Note: If firewall blocks any component, just allow access._
 
-5. Find on your taskbar the Xampp icon (it may be on hidden icons) or write Xampp on your searcher and open it:
+6. Find on your taskbar the Xampp icon (it may be on hidden icons) or write Xampp on your searcher and open it:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/kSnCfqf/xampp4medio.png" alt="xampp4medio" border="0"></a>
 
 <a href="https://ibb.co/vdw6Kmf"><img src="https://i.ibb.co/5jMgfvC/xampp4nuevofin.png" alt="xampp4nuevofin" border="0"></a>
 
-6. Active Apache and MySQL by clicking on **Start** 
+7. Active Apache and MySQL by clicking on **Start** 
 
 <a href="https://ibb.co/Y3KwWQv"><img src="https://i.ibb.co/SP1Gxyq/xampp4.png" alt="xampp4" border="0"></a>
 
