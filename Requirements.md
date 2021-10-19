@@ -158,7 +158,9 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 <a href="https://ibb.co/FK3LrcF"><img src="https://i.ibb.co/564g0CP/longway2.png" alt="longway2" border="0"></a>
 
-# Projects'Execution
+# Projects' Execution
+
+_Note: Check [Installation](https://github.com/angedramos/Security/wiki/Requirements) to run projects_
 
 1. Go to https://github.com/angedramos/Security, click on **_Code_** and click on **Download ZIP**: 
 
