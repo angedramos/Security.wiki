@@ -38,8 +38,6 @@ You'll see the table named "**product**" has changed to "**hacked**", now change
 
 7. Now click on "products_sql", then click on "hacked"
 
-<a href="https://ibb.co/wS8qgPy"><img src="https://i.ibb.co/6HGSwTY/n4.png" alt="n4" border="0"></a>
-
 8. Click on Operations Tab
 
 <a href="https://ibb.co/2KZk77W"><img src="https://i.ibb.co/12zmff7/n45.png" alt="n45" border="0"></a>
