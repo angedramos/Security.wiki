@@ -34,7 +34,7 @@ This happens because you rename the table from _"product"_ to _"hacked"._
 
 <a href="https://ibb.co/wS8qgPy"><img src="https://i.ibb.co/6HGSwTY/n4.png" alt="n4" border="0"></a>
 
-We'll see the table named "**product**" has changed to "**hacked**", now changes its name back.
+You'll see the table named "**product**" has changed to "**hacked**", now changes its name back.
 
 7. Now click on "products_sql", then click on "hacked"
 
