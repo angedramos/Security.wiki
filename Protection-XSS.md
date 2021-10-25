@@ -22,7 +22,7 @@ In this section, we're going to show how to protect against XSS, so all our data
 
 As you can see, the Web application removed the labels "**<script>**."
 
-**What's the Difference?**
+**Applied code to protection**
 
 We use this function **_strip_tags_** which will retire HTML and PHP labels from a string, in this case, from the description field
 
