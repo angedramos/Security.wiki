@@ -1,10 +1,10 @@
-_In this section, we'll show how vulnerable is this web application if we don't authenticate the real user._
+_In this section, you're going to see how vulnerable is this web application if we don't authenticate the real user._
 
 ## Execution
 
 1. Make sure Wampserver or Xampp is running.
 
-2. Copy this link on your browser: _http://localhost/Security-main/CSRF/NonProtection_CSRF/_
+2. Copy this link on your browser: _http://localhost/Security-main/CSRF/NonProtection_CSRF/_ (Skip if you're already on this page)
 
 3. You'll see a simple form about adding a product.
 
