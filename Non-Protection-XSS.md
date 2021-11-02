@@ -1,4 +1,4 @@
-In this section, we'll show how vulnerable is this web application by injecting Malicious Javascript code.
+In this section, you're going to see how vulnerable is this web application by injecting Malicious Javascript code.
 
 ## Execution
 
