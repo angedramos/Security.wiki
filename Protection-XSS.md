@@ -18,6 +18,8 @@ In this section, you're going to see how to protect against XSS, so all our data
 
 5. Save and click on _"All Registered Products"_
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/crKbH30/registered.jpg" alt="registered" border="0"></a>
+
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Fm4mwmg/Capture3.png" alt="Capture3" border="0"></a>
 
 As you can see, the Web application removed the labels "**<script>**."
