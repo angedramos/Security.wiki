@@ -16,7 +16,7 @@ Title Field
 
 > **' or '1' ='1**
 
-In this case, we're doing a Blind SQL Injection, which asks the database true or false questions and determines the answer based on the application's response.
+_In this case, we're doing a Blind SQL Injection, which asks the database true or false questions and determines the answer based on the application's response._
 
 Description Field
 
@@ -24,7 +24,7 @@ Description Field
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/vZVcmbP/n2.png" alt="n2" border="0"></a>
 
-By adding this sentence, it will execute more than one query, and one of those is to Rename a Database Table "product" to "Hacked".
+_By adding this sentence, it will execute more than one query, and one of those is to Rename a Database Table "product" to "Hacked"._
 
 5. Click on Save.
 
