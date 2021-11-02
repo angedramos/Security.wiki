@@ -16,11 +16,15 @@ Title Field
 
 > **' or '1' ='1**
 
+In this case, we're doing a Blind SQL Injection, which asks the database true or false questions and determines the answer based on the application's response.
+
 Description Field
 
 > **'; ALTER TABLE product RENAME Hacked; SELECT * FROM `product` where '1'='1**
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/vZVcmbP/n2.png" alt="n2" border="0"></a>
+
+By adding this sentence, it will execute more than one query, and one of those is to Rename a Database Table "product" to "Hacked".
 
 5. Click on Save.
 
@@ -45,10 +49,3 @@ You'll see the table named "**product**" has changed to "**hacked**", now change
 9. Search for a section named "Table Options", erase the name "**hacked**" and write "**product", then click on "**Go**."**
 
 <a href="https://ibb.co/KLxkbfJ"><img src="https://i.ibb.co/LJdWYc3/n5.png" alt="n5" border="0"></a>
-
-
-
-
-In this case, we're doing a Blind SQL Injection, which asks the database true or false questions and determines the answer based on the application's response.
-
-By adding this sentence, it will execute more than one query, and one of those is to Rename a Database Table "product" to "Hacked".
