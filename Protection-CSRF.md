@@ -1,10 +1,10 @@
-_In this section, we'll show how we can protect against a CSRF Attack._
+_In this section, you're going to see how we can protect against a CSRF Attack._
 
 ## Execution
 
 1. Make sure Wampserver or Xampp is running.
 
-2. Copy this link on your browser: _http://localhost/Security-main/CSRF/Protection_CSRF/_
+2. Copy this link on your browser: _http://localhost/Security-main/CSRF/Protection_CSRF/_ (Skip if you're already on this page)
 
 3. You'll see a simple form about adding a product.
 
