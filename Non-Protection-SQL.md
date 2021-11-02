@@ -36,7 +36,7 @@ This happens because you rename the table from _"product"_ to _"hacked"._
 
 You'll see the table named "**product**" has changed to "**hacked**", now changes its name back.
 
-7. Now click on "products_sql", then click on "hacked"
+7. Click on "products_sql", then click on "hacked"
 
 8. Click on Operations Tab
 
