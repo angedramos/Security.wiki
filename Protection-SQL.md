@@ -28,7 +28,7 @@ Description Field
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/Gd7mpb6/nuevo.png" alt="nuevo" border="0"></a>
 
-What's the Difference?
+## **Applied code to protection**
 
 We use a function called _**mysqli_real_escape_string**_, which puts first reversed bars to many characters. This function should be used
 to make data secure to send a SQL query.
