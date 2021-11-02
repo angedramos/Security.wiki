@@ -135,9 +135,13 @@ CREATE TABLE IF NOT EXISTS `product` (
   PRIMARY KEY (`id`)
 );
 
-<a href="https://ibb.co/TbZbCvZ"><img src="https://i.ibb.co/4YcYQmc/table-creation2.png" alt="table-creation2" border="0"></a>
+3. Paste it here:
 
-3. Click on "**Go**" to create a table
+
+
+4. Click on "**Go**" to create a table
+
+<a href="https://ibb.co/TbZbCvZ"><img src="https://i.ibb.co/4YcYQmc/table-creation2.png" alt="table-creation2" border="0"></a>
 
 ### _**Second Way:**_
 
