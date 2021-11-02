@@ -17,7 +17,7 @@ the excepted page.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/J5H0bVZ/n1.png" alt="n1" border="0"></a>
 
-5. Add whatever you want
+5. Add whatever you want and click on Save
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/8rzkRLc/n2.png" alt="n2" border="0"></a>
 
