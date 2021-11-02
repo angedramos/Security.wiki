@@ -117,7 +117,7 @@ After creating 3 Databases, It should look like this on the Left Side of PhpMyAd
 
 Now, there are two ways to create a table in a Database:
 
-_(You'll need to repeat the process in the other Databases you've just created)_
+_(You'll need to repeat the process in the other Databases you've just created (products_sql, products_xss,products_csrf))_
 
 ### _**First Way:**_
 
@@ -170,8 +170,8 @@ _Note: Check [Installation](https://github.com/angedramos/Security/wiki/Requirem
 
 2. Now copy the .zip file you've downloaded and go to the folder depending on the Database Management you're using:
 
-* If you're using Wampserver go to **_Folder's Installation you've chosen-> WAMP64-> WWW_** 
-* If you're using Xampp go to _**Folder's Installation you've chosen-> XAMPP-> HTDOCS**_
+* If you're using Wampserver go to **_Installation Folder you've chosen-> WAMP64-> WWW_** 
+* If you're using Xampp go to _**Installation Folder you've chosen-> XAMPP-> HTDOCS**_
 
 3. Paste the .zip file and unzip it
 
@@ -183,30 +183,42 @@ _Xampp_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/ck7zCP3/xamppcarpeta.png" alt="xamppcarpeta" border="0"></a>
 
-4. Now, you can test any project (Make sure Wampserver or Xampp is running); To try any project, copy one of the following URLs on your browser:
+4. Now, you can test any project (Make sure Wampserver or Xampp is running); To try any project, copy one of the following URLs on your browser, you'll
+see a guide about what to do on the respective project:
 
+***
+_Link:_
 **_http://localhost/Security-main/XSS/NonProtection_XSS/_**
 
+_Guide:_
+**_[Non-Protection-XSS](https://github.com/angedramos/Security/wiki/Non-Protection-XSS)_**
+
+_Link:_
 **_http://localhost/Security-main/XSS/Protection_XSS/_**
 
+_Guide:_
+**_[Protection-XSS](https://github.com/angedramos/Security/wiki/Protection-XSS)_**
+
+_Link:_
 **_http://localhost/Security-main/SQL_Injection/NonProtection_SQL_Injection/_**
 
+_Guide:_
+**_[Non-protection-SQLInjection](https://github.com/angedramos/Security/wiki/Non-Protection-SQL)_**
+
+_Link:_
 **_http://localhost/Security-main/SQL_Injection/Protection_SQL_Injection/_**
 
+_Guide:_
+**_[Protection-SQLInjection](https://github.com/angedramos/Security/wiki/Protection-SQL)_**
+
+_Link:_
 **_http://localhost/Security-main/CSRF/NonProtection_CSRF/_**
 
+_Guide:_
+**_[Non-protection-CSRF](https://github.com/angedramos/Security/wiki/Non-Protection-CSRF)_**
+
+_Link:_
 **_http://localhost/Security-main/CSRF/Protection_CSRF/_**
 
-To know more about hacking techniques applied on these projects, follow the subsequent links:
-
-* [Non-Protection-XSS](https://github.com/angedramos/Security/wiki/Non-Protection-XSS)
-
-* [Protection-XSS](https://github.com/angedramos/Security/wiki/Protection-XSS)
-
-* [Non-protection-SQLInjection](https://github.com/angedramos/Security/wiki/Non-Protection-SQL)
-
-* [Protection-SQLInjection](https://github.com/angedramos/Security/wiki/Protection-SQL)
-
-* [Non-protection-CSRF](https://github.com/angedramos/Security/wiki/Non-Protection-CSRF)
-
-* [Protection-CSRF](https://github.com/angedramos/Security/wiki/Protection-CSRF)
+_Guide:_
+**_[Protection-CSRF](https://github.com/angedramos/Security/wiki/Protection-CSRF)_**
