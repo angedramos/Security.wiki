@@ -183,8 +183,7 @@ _Xampp_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/ck7zCP3/xamppcarpeta.png" alt="xamppcarpeta" border="0"></a>
 
-4. Now, you can test any project (Make sure Wampserver or Xampp is running); To try any project, copy one of the following URLs on your browser, you'll
-see a guide about what to do on the respective project:
+4. Now, you can test any project (Make sure Wampserver or Xampp is running); To try any project, copy one of the following URLs on your browser, each link has its guide which tells you what and how to use the project
 
 ***
 _Link:_
@@ -193,11 +192,15 @@ _Link:_
 _Guide:_
 **_[Non-Protection-XSS](https://github.com/angedramos/Security/wiki/Non-Protection-XSS)_**
 
+***
+
 _Link:_
 **_http://localhost/Security-main/XSS/Protection_XSS/_**
 
 _Guide:_
 **_[Protection-XSS](https://github.com/angedramos/Security/wiki/Protection-XSS)_**
+
+***
 
 _Link:_
 **_http://localhost/Security-main/SQL_Injection/NonProtection_SQL_Injection/_**
@@ -205,17 +208,23 @@ _Link:_
 _Guide:_
 **_[Non-protection-SQLInjection](https://github.com/angedramos/Security/wiki/Non-Protection-SQL)_**
 
+***
+
 _Link:_
 **_http://localhost/Security-main/SQL_Injection/Protection_SQL_Injection/_**
 
 _Guide:_
 **_[Protection-SQLInjection](https://github.com/angedramos/Security/wiki/Protection-SQL)_**
 
+***
+
 _Link:_
 **_http://localhost/Security-main/CSRF/NonProtection_CSRF/_**
 
 _Guide:_
 **_[Non-protection-CSRF](https://github.com/angedramos/Security/wiki/Non-Protection-CSRF)_**
+
+***
 
 _Link:_
 **_http://localhost/Security-main/CSRF/Protection_CSRF/_**
