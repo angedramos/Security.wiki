@@ -22,9 +22,9 @@ Description Field
 
 > **'; ALTER TABLE product RENAME Hacked; SELECT * FROM `product` where '1'='1**
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/vZVcmbP/n2.png" alt="n2" border="0"></a>
-
 _By adding this sentence, it will execute more than one query, and one of those is to Rename a Database Table "product" to "Hacked"._
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/vZVcmbP/n2.png" alt="n2" border="0"></a>
 
 5. Click on Save.
 
