@@ -10,7 +10,7 @@ _In this section, you're going to see how we can protect against a CSRF Attack._
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
-4. Write _**http://localhost/Security-main/CSRF/Protection_CSRF/hacker.php**_ on another browser tab, and you'll see a similar Web Application with remarkable differences.
+4. Copy _**http://localhost/Security-main/CSRF/Protection_CSRF/hacker.php**_ on another browser tab, and you'll see a similar Web Application with remarkable differences.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/J5H0bVZ/n1.png" alt="n1" border="0"></a>
 
