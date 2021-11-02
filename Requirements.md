@@ -141,7 +141,7 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 ### _**Second Way:**_
 
-1. Click on one of the Databases you created, on the "Structure" tab, search for a section named "Create table" and write: "**product**" in the name field and #**Columns** = 3, finally click on "**Go**" 
+1. Click on one of the three Databases created, on the "Structure" tab, search for a section named "Create table" and write: "**product**" in the name field and #**Columns** = 3, finally click on "**Go**" 
 
 <a href="https://ibb.co/Y0JG8Tb"><img src="https://i.ibb.co/MBKLp59/longway.png" alt="longway" border="0"></a>
 
