@@ -4,7 +4,7 @@ In this section, we're going to show how to protect against XSS, so all our data
 
 1. Make sure Wampserver or Xampp is running
 
-2. Copy this link on your browser: http://localhost/Security-main/XSS/Protection_XSS/
+2. Copy this link on your browser: http://localhost/Security-main/XSS/Protection_XSS/ (Skip if you're already on this page)
 
 3. You'll see a simple form about adding a product.
 
