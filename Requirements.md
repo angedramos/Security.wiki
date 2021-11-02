@@ -1,7 +1,7 @@
 # Introduction
 
 _In this section we're going to set up all necessary programs to run projects._
-_We'll be using **Wampserver** or **Xampp** as a Database Manager._
+It's needed to use **Wampserver** or **Xampp** as a Database Manager._
 
 # Installation
 
@@ -91,7 +91,7 @@ To check if it's working,  copy http://localhost/ on your browser. This is what 
 
 ## Databases and Tables Creation
 
-_In this section, we're going to create Databases and tables to store all data that we'll use to test projects_
+_In this section, you're going to create Databases and tables to store all data that it's necessary to test the projects_
 
 1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_*.
 
@@ -121,11 +121,13 @@ _(You'll need to repeat the process in the other Databases you've just created (
 
 ### _**First Way:**_
 
-1. Click on one of the Database you created and go to SQL Tab
+1. Click on one of the three Databases you created and go to SQL Tab
 
 <a href="https://ibb.co/1M9tbyH"><img src="https://i.ibb.co/3v09k6t/Capturefirst.png" alt="Capturefirst" border="0"></a>
 
 2. Now copy the following code:
+
+***
 
 DROP TABLE IF EXISTS `product`;
 CREATE TABLE IF NOT EXISTS `product` (
@@ -135,13 +137,15 @@ CREATE TABLE IF NOT EXISTS `product` (
   PRIMARY KEY (`id`)
 );
 
+***
+
 3. Paste it here:
 
-
+<a href="https://ibb.co/wYG8d4p"><img src="https://i.ibb.co/M9wKg7P/nuevo.png" alt="nuevo" border="0"></a>
 
 4. Click on "**Go**" to create a table
 
-<a href="https://ibb.co/TbZbCvZ"><img src="https://i.ibb.co/4YcYQmc/table-creation2.png" alt="table-creation2" border="0"></a>
+<a href="https://ibb.co/52vs2d4"><img src="https://i.ibb.co/kM0qMpB/adam2.png" alt="adam2" border="0"></a>
 
 ### _**Second Way:**_
 
