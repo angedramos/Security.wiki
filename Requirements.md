@@ -1,6 +1,6 @@
 # Introduction
 
-_In this section we're going to set up all necessary programs to run the projects._
+_In this section, you're going to set up all necessary programs to run the projects._
 It's needed to use **Wampserver** or **Xampp** as a Database Manager.
 
 # Installation
@@ -176,22 +176,37 @@ _Note: Check [Installation](https://github.com/angedramos/Security/wiki/Requirem
 
 <a href="https://ibb.co/VMV9Xfk"><img src="https://i.ibb.co/Dw4W30j/githubss.png" alt="githubss" border="0"></a>
 
-2. Now copy the .zip file you've downloaded and go to the folder depending on the Database Management you're using:
+2. Unzipped the project, copy the folder named "_**Security-main**_" and go to the folder where you installed one of the Database Managers you're using:
 
-* If you're using Wampserver go to **_Installation Folder you've chosen-> WAMP64-> WWW_** 
-* If you're using Xampp go to _**Installation Folder you've chosen-> XAMPP-> HTDOCS**_
+### Wampserver
 
-3. Paste the .zip file and unzip it
+* _Look for a folder named **wamp64** and double-click on it_
 
-_Wampserver_
+<a href="https://ibb.co/DrdXjMw"><img src="https://i.ibb.co/PDkpVW1/wamp64.jpg" alt="wamp64" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/7p8PP1B/showwww.png" alt="showwww" border="0"></a>
+* _Look for a folder named **www** and double-click on it_
 
-_Xampp_
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/jvBHsPV/www.jpg" alt="www" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/ck7zCP3/xamppcarpeta.png" alt="xamppcarpeta" border="0"></a>
+* _Copy the folder "**Security-main**" inside_
 
-4. Now, you can test any project (Make sure Wampserver or Xampp is running); To try any project, copy one of the following URLs on your browser, each link has its guide which tells you what and how to use the project
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/n7qBgMW/security-mainnew.jpg" alt="security-mainnew" border="0"></a>
+
+## Xampp
+
+* _Look for a folder named **xampp** and double-click on it_
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/mhwDL8w/xamppimage.jpg" alt="xamppimage" border="0"></a>
+
+* _Look for a folder named **htdocs** and double-click on it_
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/ns5CGZX/htdocs.jpg" alt="htdocs" border="0"></a>
+
+* _Copy the folder "**Security-main**" inside_
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/ncvtcbJ/Security-mainxampp.jpg" alt="Security-mainxampp" border="0"></a>
+
+3. Now, you can test any project (Make sure Wampserver or Xampp is running); To try any project, copy one of the following URLs on your browser, each link has its guide which tells you what and how to use the project
 
 ***
 _Link:_
