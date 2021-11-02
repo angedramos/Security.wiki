@@ -4,7 +4,7 @@ In this section, we'll show how vulnerable is this web application by injecting 
 
 1. Make sure Wampserver or Xampp is running.
 
-2. Copy this link on your browser: _http://localhost/Security-main/XSS/NonProtection_XSS/_
+2. Copy this link on your browser: _http://localhost/Security-main/XSS/NonProtection_XSS/_ (Skip if you're already in that page)
 
 3. You'll see a simple form about adding a product.
 
@@ -20,7 +20,7 @@ In this section, we'll show how vulnerable is this web application by injecting 
 
 <a href="https://ibb.co/dGRN5bn"><img src="https://i.ibb.co/RzqXDhL/n4.png" alt="n4" border="0"></a>
 
-You'll see that script was executed which it's a considerable risk for this Web Application if manages sensitives data like Password, Credit Number, etc. This type of attack is a "_Stored XSS_" because the script is kept in the server, So we need to delete that data stored in the Database.
+You'll see that script was executed which it's a considerable risk for this Web Application if manages sensitive data like Passwords, Credit Numbers, etc. This type of attack is a "_Stored XSS_" because the script is kept in the server, So we need to delete that data stored in the Database.
 
 6. Go to http://127.0.0.1/phpmyadmin/, click on "**products_xss**", then click on "**product**"
 
