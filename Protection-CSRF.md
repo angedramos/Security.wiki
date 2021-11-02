@@ -23,7 +23,7 @@ Because this is the way to verify that all necessary data comes from the expecte
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6P3pKZN/4.png" alt="4" border="0"></a>
 
-_**What's the Difference?**_
+## **Applied code to protection**
 
 We generate a random code-named "token"
 
