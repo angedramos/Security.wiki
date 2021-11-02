@@ -16,7 +16,7 @@ Title Field
 
 > **' or '1' ='1**
 
-_In this case, we're doing a Blind SQL Injection, which asks the database true or false questions and determines the answer based on the application's response._
+_In this case, you're doing a **Blind SQL Injection**, which asks the database true or false questions and determines the answer based on the application's response._
 
 Description Field
 
