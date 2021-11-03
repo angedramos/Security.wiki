@@ -30,6 +30,8 @@ _By adding this sentence, it will execute more than one query, and one of those 
 
 _Note: If you click on "All Registered Products", you'll see this error_
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/q5gw34R/sqlnonss.jpg" alt="sqlnonss" border="0"></a>
+
 <a href="https://ibb.co/fr5nzp9"><img src="https://i.ibb.co/P1n9vhM/n3.png" alt="n3" border="0"></a>
 
 This happens because you rename the table from _"product"_ to _"hacked"._
