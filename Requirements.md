@@ -255,7 +255,7 @@ _Link:_
 _Guide:_
 **_[Protection-CSRF](https://github.com/angedramos/Security/wiki/Protection-CSRF)_**
 
-## Stop Services
+# Stop Services
 
 If you are no longer using the Database Manager then stop it this way:
 
