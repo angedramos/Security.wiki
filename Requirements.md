@@ -83,9 +83,9 @@ Click on the icon, then click on "**Start All Services**" and wait for a few min
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
-_If it does not work, **restart all services**_.
+_If it does not work, **Restart all services**_.
 
-To check if it's working,  copy http://localhost/ on your browser. This is what it must show:
+To check if it's working, copy http://localhost/ on your browser. This is what it must show:
 
 <a href="https://ibb.co/94ykMCw"><img src="https://i.ibb.co/dpkwhzb/wampcheck.png" alt="wampcheck" border="0"></a>
 
@@ -254,3 +254,29 @@ _Link:_
 
 _Guide:_
 **_[Protection-CSRF](https://github.com/angedramos/Security/wiki/Protection-CSRF)_**
+
+## Stop Services
+
+If you are no longer using the Database Manager then stop it this way:
+
+### Wampserver
+
+Click on the icon, then click on "**Stop All Services**":
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
+
+Then, right-click on that icon and click on "**exit**"
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/sRRjFCh/iconwamp.png" alt="iconwamp" border="0"></a>
+
+### Xampp
+
+Find on your taskbar the Xampp icon (it may be on hidden icons) or write Xampp on your searcher and open it:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/kSnCfqf/xampp4medio.png" alt="xampp4medio" border="0"></a>
+
+<a href="https://ibb.co/vdw6Kmf"><img src="https://i.ibb.co/5jMgfvC/xampp4nuevofin.png" alt="xampp4nuevofin" border="0"></a>
+
+First, click on "Stop" the active services, then click on "Quit"
+
+<a href="https://ibb.co/s6TW4Bq"><img src="https://i.ibb.co/WPrVXTf/stopxampp.png" alt="stopxampp" border="0"></a> 
