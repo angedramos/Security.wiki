@@ -37,7 +37,7 @@ As you can see, the data was saved, which indicates Web Application doesn't have
 
 _You can check it on the database "**products_csrf**" as well_
 
-* Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_*.
+* Go to http://127.0.0.1/phpmyadmin/, write in username **_root_* and click on "**Go**".
 
 * Click on "**+**" to expand "products"
 
