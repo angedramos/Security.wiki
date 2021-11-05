@@ -255,6 +255,8 @@ _Link:_
 _Guide:_
 **_[Protection-CSRF](https://github.com/angedramos/Security/wiki/Protection-CSRF)_**
 
+***
+
 # Stop Services
 
 If you are no longer using the Database Manager then stop it this way:
@@ -265,7 +267,7 @@ Click on the icon, then click on "**Stop All Services**":
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
-Then, right-click on that icon and click on "**exit**"
+Then, right-click on that icon (again) and click on "**exit**"
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/sRRjFCh/iconwamp.png" alt="iconwamp" border="0"></a>
 
