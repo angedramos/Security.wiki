@@ -92,7 +92,7 @@ To check if it's working, copy http://localhost/ on your browser. This is what i
 
 _In this section, you're going to create Databases and tables to store all data that it's necessary to test the projects_
 
-1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_*.
+1. Go to http://127.0.0.1/phpmyadmin/ and write in username **_root_**.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/k5ZW9H7/phpmyadmin.png" alt="phpmyadmin" border="0"></a>
 
