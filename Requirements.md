@@ -55,8 +55,9 @@ So, this is what it must show:
 
 <a href="https://ibb.co/RydxFy2"><img src="https://i.ibb.co/FVCSrV6/Wamplibraries.png" alt="Wamplibraries" border="0"></a>
 
-2. Download WampServer: https://www.wampserver.com/en/, and install it:
+2. Download WampServer for your current O.S: https://www.wampserver.com/en/.
 
+* Once you've downloaded it, execute it.
 * Choose the language.
 * Accept the license.
 * Choose these components: PHP, MariaDB, and MySQL.
