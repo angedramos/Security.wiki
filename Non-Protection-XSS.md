@@ -30,7 +30,7 @@ Click on "Ok"
 
 You'll see that script was executed which it's a considerable risk for this Web Application if manages sensitive data like Passwords, Credit Numbers, etc. This type of attack is a "_Stored XSS_" because the script is kept in the server, So we need to delete that data stored in the Database.
 
-6. Go to http://127.0.0.1/phpmyadmin/, click on "**products_xss**", then click on "**product**"
+6. Go to http://127.0.0.1/phpmyadmin/, expand "products", click on "**products_xss**", then click on "**product**"
 
 <a href="https://ibb.co/1mVKCqr"><img src="https://i.ibb.co/6WhbKPH/deletexss.png" alt="deletexss" border="0"></a>
 
