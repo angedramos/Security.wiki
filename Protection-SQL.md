@@ -34,7 +34,7 @@ _By adding this sentence, it will execute more than one query, and one of those 
 
 <a href="https://ibb.co/3mJT7mq"><img src="https://i.ibb.co/RT5g9Tm/SEESL.jpg" alt="SEESL" border="0"></a>
 
-**As you can see, the sentence has many reversed bars, which doesn't allow the execution of the SQL Query to prevent external attacks.**
+**As you can see, the sentence was saved with many reversed bars, which doesn't allow the execution of the SQL Query to prevent external attacks.**
 
 You can check it on the Database:
 
