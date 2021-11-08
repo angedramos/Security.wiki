@@ -34,7 +34,7 @@ This type of attack is a "_Stored XSS_" because the script is kept in the server
 
 So you need to delete that data stored in the Database.
 
-_Go to http://127.0.0.1/phpmyadmin/ (If there's inactivity just write in username **_root_* and click on "Go")._
+_Go to http://127.0.0.1/phpmyadmin/ (If there's inactivity just write in username **_root_** and click on "Go")._
 
 _1. Expand "**products**"_
 
