@@ -22,7 +22,7 @@ the excepted page.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/8rzkRLc/n2.png" alt="n2" border="0"></a>
 
 When you try to save it, the Web Application will show a message "CSRF Token Not Found" ¿Why?.
-Because this is the way to verify that all necessary data comes from the expected page and not from third ones. So, you won't be able to add data from that hacked web application.
+Because the token is the way to verify that all necessary data comes from the expected page and not from third ones. So, you won't be able to add data from that hacked web application.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6P3pKZN/4.png" alt="4" border="0"></a>
 
