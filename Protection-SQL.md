@@ -44,7 +44,7 @@ _1. Expand "**products**"_
 
 _2. Expand "**products_sql**"_
 
-_3. Click on "**product**" (The last query did not rename the table's name, so it's protected against SQL Injection)_
+_3. Click on "**product**" (The last query did not change the table's name, so it's protected against SQL Injection)_
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/KKmJsv0/vvvaca.png" alt="vvvaca" border="0"></a>
 
