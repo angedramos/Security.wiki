@@ -35,21 +35,17 @@ As you can see, the data was saved, which indicates Web Application doesn't have
 
 <a href="https://ibb.co/pXncz7V"><img src="https://i.ibb.co/zfNpRM9/n8.jpg" alt="n8" border="0"></a>
 
-_You can check it on the database "**products_csrf**" as well_
+You can check it on the Database:
 
-* Go to http://127.0.0.1/phpmyadmin/, write in username **_root_* and click on "**Go**".
+_Go to http://127.0.0.1/phpmyadmin/ (If there's inactivity just write in username **_root_** and click on "Go")._
 
-* Click on "**+**" to expand "products"
+_1. Expand "**products**"_
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/kcWNdT7/Untitled-Diagram-Page-2-drawio.png" alt="Untitled-Diagram-Page-2-drawio" border="0"></a>
+_2. Expand "**products_csrf**"_
 
-* Click on "**+**" expand "products_csrf"
+_3. Click on "**product**"_
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/hMKnGrH/Untitled-Diagram-Page-2-drawio-1.png" alt="Untitled-Diagram-Page-2-drawio-1" border="0"></a>
-
-* Click on "product"
-
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/LCs987B/Untitled-Diagram-Page-2-drawio-2.png" alt="Untitled-Diagram-Page-2-drawio-2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/pJr2NYg/csrfd.png" alt="csrfd" border="0"></a>
 
 You can see the data added from the hacked Web Application:
 
