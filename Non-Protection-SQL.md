@@ -52,6 +52,6 @@ Click on **Operations** Tab
 
 <a href="https://ibb.co/2KZk77W"><img src="https://i.ibb.co/12zmff7/n45.png" alt="n45" border="0"></a>
 
-Search for a section named "**Table Options**", erase the name "**hacked**" and write "**product**", then click on "**Go**."
+Search for a section named "**Table Options**", inside that section look for "**Rename table to**",  erase the name "**hacked**" and write "**product**", then click on "**Go**."
 
 <a href="https://ibb.co/KLxkbfJ"><img src="https://i.ibb.co/LJdWYc3/n5.png" alt="n5" border="0"></a>
