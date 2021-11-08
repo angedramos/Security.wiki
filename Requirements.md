@@ -98,7 +98,7 @@ _In this section, you're going to create Databases and tables to store all data 
 
 2. Click on "Go".
 
-3. To create a Database, click on **New**, write the name, and click on **create** (Just focus on the selected fields).
+3. To create a Database, click on **New**, write a name, and click on **create** (Just focus on the selected fields).
 
 _Note: You need to create three Databases with these names:_
 
