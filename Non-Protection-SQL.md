@@ -34,20 +34,24 @@ _Note: If you click on "All Registered Products", you'll see this error_
 
 <a href="https://ibb.co/fr5nzp9"><img src="https://i.ibb.co/P1n9vhM/n3.png" alt="n3" border="0"></a>
 
-This happens because you rename the table from _"product"_ to _"hacked"._
+This happens because you renamed the table from _"product"_ to _"hacked"._ Which it's a big risk that anyone can modify the Web application's data and structure from the client-side (The form). 
 
-6. Go to **http://127.0.0.1/phpmyadmin/** and check the Database "products_sql".
+_So, for this project, you need to rename the table:_
 
-<a href="https://ibb.co/wS8qgPy"><img src="https://i.ibb.co/6HGSwTY/n4.png" alt="n4" border="0"></a>
+_Go to http://127.0.0.1/phpmyadmin/ (If there's inactivity just write in username **_root_** and click on "Go")._
 
-You'll see the table named "**product**" has changed to "**hacked**", now changes its name back.
+_1. Expand "**products**"_
 
-7. Click on "products_sql", then click on "hacked" (See step #6)
+_2. Expand "products_sql"_
 
-8. Click on Operations Tab
+_3. Click on "**hacked**"_
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/TtjVBC7/nosqlqq.png" alt="nosqlqq" border="0"></a>
+
+Click on **Operations** Tab
 
 <a href="https://ibb.co/2KZk77W"><img src="https://i.ibb.co/12zmff7/n45.png" alt="n45" border="0"></a>
 
-9. Search for a section named "Table Options", erase the name "**hacked**" and write "**product", then click on "**Go**."**
+Search for a section named "**Table Options**", erase the name "**hacked**" and write "**product**", then click on "**Go**."
 
 <a href="https://ibb.co/KLxkbfJ"><img src="https://i.ibb.co/LJdWYc3/n5.png" alt="n5" border="0"></a>
