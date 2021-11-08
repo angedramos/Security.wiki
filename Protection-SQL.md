@@ -1,4 +1,4 @@
-_In this section, you're going to see show how vulnerable is this web application by injecting SQL Code._
+_In this section, you're going to see show how to protect the web application from SQL Injection._
 
 ## Execution
 
