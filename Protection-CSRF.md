@@ -10,11 +10,14 @@ _In this section, you're going to see how we can protect against a CSRF Attack._
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/YZ9pHNz/n1.png" alt="n1" border="0"></a>
 
+You can add a product with no trouble. The real thing is to prevent someone else can adding a product from other places different to
+the excepted page.
+
 4. Copy _**http://localhost/Security-main/CSRF/Protection_CSRF/hacker.php**_ on another browser tab, and you'll see a similar Web Application with remarkable differences.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/J5H0bVZ/n1.png" alt="n1" border="0"></a>
 
-5. Add whatever you want and save it.
+5. Add whatever you want (Both fields are required) and save it.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/8rzkRLc/n2.png" alt="n2" border="0"></a>
 
