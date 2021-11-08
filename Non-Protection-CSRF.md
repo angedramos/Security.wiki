@@ -19,7 +19,7 @@ the excepted page.
 
 _Now, Here start the identity theft:_
 
-5. Write whatever you want and click on Save
+5. Write whatever you want (Both Fields are required) and click on Save
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/8rzkRLc/n2.png" alt="n2" border="0"></a>
 
