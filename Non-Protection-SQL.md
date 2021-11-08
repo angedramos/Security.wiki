@@ -50,8 +50,8 @@ _3. Click on "**hacked**"_
 
 Click on **Operations** Tab
 
-<a href="https://ibb.co/2KZk77W"><img src="https://i.ibb.co/12zmff7/n45.png" alt="n45" border="0"></a>
+<a href="https://ibb.co/Ch9vccg"><img src="https://i.ibb.co/r4pMjjY/new33334.png" alt="new33334" border="0"></a>
 
 Search for a section named "**Table Options**", inside that section look for "**Rename table to**",  erase the name "**hacked**" and write "**product**", then click on "**Go**."
 
-<a href="https://ibb.co/KLxkbfJ"><img src="https://i.ibb.co/LJdWYc3/n5.png" alt="n5" border="0"></a>
+<a href="https://ibb.co/bzfN2BB"><img src="https://i.ibb.co/zGkP7RR/new333345.png" alt="new333345" border="0"></a>
