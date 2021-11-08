@@ -1,4 +1,4 @@
-_In this section, you're going to see how we can protect against a CSRF Attack._
+_In this section, you're going to see how to protect against a CSRF Attack._
 
 ## Execution
 
