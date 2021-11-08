@@ -5,8 +5,6 @@ It's needed to use **Wampserver** or **Xampp** as a Database Manager.
 
 # Installation
 
-_Note_: _Install Wampserver or Xampp, It's not recommended to have both_
-
 ## Xampp
 
 1. To install Xampp, click on this link: https://www.apachefriends.org/es/download.html and search the installer for your current O.S (The projects will be using version 7.3)
