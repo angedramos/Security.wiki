@@ -28,13 +28,23 @@ Click on "Ok"
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/2tXDZyz/nochange.jpg" alt="nochange" border="0"></a>
 
-You'll see that script was executed which it's a considerable risk for this Web Application if manages sensitive data like Passwords, Credit Numbers, etc. This type of attack is a "_Stored XSS_" because the script is kept in the server, So we need to delete that data stored in the Database.
+You'll see that script was executed which it's a considerable risk for this Web Application if manages sensitive data like Passwords, Credit Numbers, etc. 
 
-6. Go to http://127.0.0.1/phpmyadmin/, expand "products", click on "**products_xss**", then click on "**product**"
+This type of attack is a "_Stored XSS_" because the script is kept in the server, which means every time you click on _"**All Registered Products**"_ the script will always be executed.
 
-<a href="https://ibb.co/1mVKCqr"><img src="https://i.ibb.co/6WhbKPH/deletexss.png" alt="deletexss" border="0"></a>
+So you need to delete that data stored in the Database.
 
-7. Finally, click on **Delete**
+_Go to http://127.0.0.1/phpmyadmin/ (If there's inactivity just write in username **_root_* and click on "Go")._
+
+_1. Expand "**products**"_
+
+_2. Expand "products_xss"_
+
+_3. Click on "**product**"_
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/tBkS32F/nuevoxsspro.png" alt="nuevoxsspro" border="0"></a>
+
+Finally, click on **Delete**
 
 <a href="https://ibb.co/yqJbjpb"><img src="https://i.ibb.co/Wf1YJ0Y/deletexss2.png" alt="deletexss2" border="0"></a>
 
