@@ -9,7 +9,7 @@ _Note_: _Install Wampserver or Xampp, It's not recommended to have both_
 
 ## Xampp
 
-1. To install Xampp, click on this link: https://www.apachefriends.org/es/download.html and search the installer for your current O.S (We'll be using version 7.3)
+1. To install Xampp, click on this link: https://www.apachefriends.org/es/download.html and search the installer for your current O.S (The projects will be using version 7.3)
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/RPQt9qy/xampp1.png" alt="xampp1" border="0"></a>
 
@@ -117,7 +117,7 @@ After creating 3 Databases, It should look like this on the Left Side of PhpMyAd
 
 Now, there are two ways to create a table in a Database:
 
-_(You'll need to repeat the process in the other Databases you've just created (products_sql, products_xss,products_csrf))_
+_(You'll need to repeat the process in the other Databases you've just created (products_sql, products_xss, products_csrf)_
 
 ### _**First Way:**_
 
@@ -153,7 +153,7 @@ CREATE TABLE IF NOT EXISTS `product` (
 
 <a href="https://ibb.co/Y0JG8Tb"><img src="https://i.ibb.co/MBKLp59/longway.png" alt="longway" border="0"></a>
 
-2. Fill the blanks based on the Next Image and click on Save.
+2. Fill the blanks based on the Next Image and save it.
 
 `1.id`
 `2.INT`
@@ -259,7 +259,7 @@ _Guide:_
 
 # Stop Services
 
-If you are no longer using the Database Manager then stop it this way:
+If you are no longer using the Database Manager then stop it like this:
 
 ### Wampserver
 
