@@ -1,6 +1,6 @@
 Welcome to the Security wiki!
 
-This repository shows some of the most common hacking techniques and how to protect against them. The main objective is to see how dangerous is avoiding the appropriate security methods to face these techniques whose can make big trouble when it comes to protecting Sensitive Data:
+This repository shows some of the most common hacking techniques and how to protect against them. The main objective is to see how dangerous is to avoid the appropriate security methods to face these techniques which can make big trouble when it comes to protecting Sensitive Data:
 
 These are some of the most known hacking techniques:
 
